@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-11-28T14:09:11.176Z",
+  "generatedAt": "2026-11-29T14:11:40.756Z",
   "mode": "regular",
   "sources": [
     "json.tarkov.dev",
     "escapefromtarkov.fandom.com"
   ],
-  "taskCount": 428,
+  "taskCount": 431,
   "excludedNonRaidCount": 75,
   "qa": {
     "status": "pass",
-    "checkCount": 3580,
+    "checkCount": 3607,
     "criticalCount": 0,
     "warningCount": 0
   },
@@ -102,6 +102,35 @@
       "name": "Exit Here",
       "raidRelevant": true,
       "taskRequirements": []
+    },
+    "6a763df2161e4b45b1015663": {
+      "name": "A Familiar Face...",
+      "raidRelevant": true,
+      "taskRequirements": []
+    },
+    "6a763f35ce9a947b4d0918b6": {
+      "name": "Scope the Clearing",
+      "raidRelevant": true,
+      "taskRequirements": [
+        {
+          "taskId": "6a763df2161e4b45b1015663",
+          "statuses": [
+            "complete"
+          ]
+        }
+      ]
+    },
+    "6a764462e432ba0a190a7fe9": {
+      "name": "Ease the Move",
+      "raidRelevant": true,
+      "taskRequirements": [
+        {
+          "taskId": "6a763f35ce9a947b4d0918b6",
+          "statuses": [
+            "complete"
+          ]
+        }
+      ]
     },
     "596a204686f774576d4c95de": {
       "name": "Sanitary Standards - Part 2",
@@ -16197,6 +16226,79 @@
       "wikiRevision": 367446
     },
     {
+      "id": "6a764462e432ba0a190a7fe9",
+      "name": "Ease the Move",
+      "trader": "Peacekeeper",
+      "maps": [
+        "Lighthouse"
+      ],
+      "type": "Place",
+      "objectives": [
+        "Locate and mark the first Rogue stash at the abandoned island village with an MS2000 Marker on Lighthouse",
+        "Locate and mark the second Rogue stash at the abandoned island village with an MS2000 Marker on Lighthouse",
+        "Locate and mark the Rogue stash at the grotto with an MS2000 Marker on Lighthouse"
+      ],
+      "objectiveDetails": [
+        {
+          "text": "Locate and mark the first Rogue stash at the abandoned island village with an MS2000 Marker on Lighthouse",
+          "category": "Place",
+          "maps": [
+            "Lighthouse"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        },
+        {
+          "text": "Locate and mark the second Rogue stash at the abandoned island village with an MS2000 Marker on Lighthouse",
+          "category": "Place",
+          "maps": [
+            "Lighthouse"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        },
+        {
+          "text": "Locate and mark the Rogue stash at the grotto with an MS2000 Marker on Lighthouse",
+          "category": "Place",
+          "maps": [
+            "Lighthouse"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "item",
+          "name": "MS2000 Marker",
+          "qty": 3,
+          "slot": null,
+          "itemId": "",
+          "sourceObjective": "Locate and mark the first Rogue stash at the abandoned island village with an MS2000 Marker on Lighthouse"
+        }
+      ],
+      "restrictions": [],
+      "fir": [],
+      "minLevel": 7,
+      "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Ease_the_Move",
+      "taskRequirements": [
+        {
+          "taskId": "6a763f35ce9a947b4d0918b6",
+          "statuses": [
+            "complete"
+          ]
+        }
+      ],
+      "raidRelevant": true,
+      "raidClass": "MAP_BOUND",
+      "mapBoundMaps": [
+        "Lighthouse"
+      ],
+      "hasAnyRaidObjectives": false,
+      "source": "json.tarkov.dev + Tarkov Wiki",
+      "wikiRevision": 366647
+    },
+    {
       "id": "5a27b75b86f7742e97191958",
       "name": "Fishing Gear",
       "trader": "Peacekeeper",
@@ -26573,6 +26675,84 @@
       "wikiRevision": 368586
     },
     {
+      "id": "6a763df2161e4b45b1015663",
+      "name": "A Familiar Face...",
+      "trader": "Skier",
+      "maps": [
+        "Lighthouse"
+      ],
+      "type": "Survive",
+      "objectives": [
+        "Extract from Lighthouse through the Armored Train while wearing a Kirasa-N or NFM THOR CRV body armor"
+      ],
+      "objectiveDetails": [
+        {
+          "text": "Extract from Lighthouse through the Armored Train while wearing a Kirasa-N or NFM THOR CRV body armor",
+          "category": "Survive",
+          "maps": [
+            "Lighthouse"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "gear",
+          "name": "Kirasa-N or NFM THOR CRV body armor",
+          "qty": 1,
+          "slot": "armor",
+          "itemId": "",
+          "sourceObjective": "Extract from Lighthouse through the Armored Train while wearing a Kirasa-N or NFM THOR CRV body armor"
+        },
+        {
+          "kind": "gear",
+          "name": "BNTI Kirasa-N body armor",
+          "qty": 1,
+          "slot": "armor",
+          "itemId": "5b44d22286f774172b0c9de8",
+          "sourceObjective": "Extract from Lighthouse through the Armored Train while wearing a Kirasa-N or NFM THOR CRV body armor"
+        },
+        {
+          "kind": "gear",
+          "name": "BNTI Kirasa-N body armor (Green)",
+          "qty": 1,
+          "slot": "armor",
+          "itemId": "67ab2f28dafe3b22670c9116",
+          "sourceObjective": "Extract from Lighthouse through the Armored Train while wearing a Kirasa-N or NFM THOR CRV body armor"
+        },
+        {
+          "kind": "gear",
+          "name": "NFM THOR Concealable Reinforced Vest body armor (Head Eyes)",
+          "qty": 1,
+          "slot": "armor",
+          "itemId": "68a89146212dbbeead0d5636",
+          "sourceObjective": "Extract from Lighthouse through the Armored Train while wearing a Kirasa-N or NFM THOR CRV body armor"
+        },
+        {
+          "kind": "gear",
+          "name": "NFM THOR Concealable Reinforced Vest body armor",
+          "qty": 1,
+          "slot": "armor",
+          "itemId": "609e8540d5c319764c2bc2e9",
+          "sourceObjective": "Extract from Lighthouse through the Armored Train while wearing a Kirasa-N or NFM THOR CRV body armor"
+        }
+      ],
+      "restrictions": [],
+      "fir": [],
+      "minLevel": 7,
+      "wikiLink": "https://escapefromtarkov.fandom.com/wiki/A_Familiar_Face...",
+      "taskRequirements": [],
+      "raidRelevant": true,
+      "raidClass": "MAP_BOUND",
+      "mapBoundMaps": [
+        "Lighthouse"
+      ],
+      "hasAnyRaidObjectives": false,
+      "source": "json.tarkov.dev + Tarkov Wiki",
+      "wikiRevision": 366655
+    },
+    {
       "id": "64f5e20652fc01298e2c61e3",
       "name": "Beyond the Red Meat",
       "trader": "Skier",
@@ -28634,6 +28814,73 @@
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
       "wikiRevision": 366149
+    },
+    {
+      "id": "6a763f35ce9a947b4d0918b6",
+      "name": "Scope the Clearing",
+      "trader": "Skier",
+      "maps": [
+        "Lighthouse",
+        "Woods"
+      ],
+      "type": "Place",
+      "objectives": [
+        "Plant the first Wi-Fi Camera at the smuggler train platform on Lighthouse",
+        "Plant the second Wi-Fi Camera at the smuggler train platform on Lighthouse",
+        "Plant the third Wi-Fi Camera at the Woods transit on Lighthouse"
+      ],
+      "objectiveDetails": [
+        {
+          "text": "Plant the first Wi-Fi Camera at the smuggler train platform on Lighthouse",
+          "category": "Place",
+          "maps": [
+            "Lighthouse"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        },
+        {
+          "text": "Plant the second Wi-Fi Camera at the smuggler train platform on Lighthouse",
+          "category": "Place",
+          "maps": [
+            "Lighthouse"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        },
+        {
+          "text": "Plant the third Wi-Fi Camera at the Woods transit on Lighthouse",
+          "category": "Place",
+          "maps": [
+            "Woods",
+            "Lighthouse"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        }
+      ],
+      "requirements": [],
+      "restrictions": [],
+      "fir": [],
+      "minLevel": 7,
+      "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Scope_the_Clearing",
+      "taskRequirements": [
+        {
+          "taskId": "6a763df2161e4b45b1015663",
+          "statuses": [
+            "complete"
+          ]
+        }
+      ],
+      "raidRelevant": true,
+      "raidClass": "MAP_BOUND",
+      "mapBoundMaps": [
+        "Lighthouse",
+        "Woods"
+      ],
+      "hasAnyRaidObjectives": false,
+      "source": "json.tarkov.dev + Tarkov Wiki",
+      "wikiRevision": 366644
     },
     {
       "id": "666314bf1cd52e3d040a2e78",
