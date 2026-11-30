@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:11:40.756Z",
+  "generatedAt": "2026-11-30T16:51:30.080Z",
   "mode": "regular",
   "sources": [
     "json.tarkov.dev",
@@ -6470,12 +6470,12 @@
       ],
       "type": "Locate",
       "objectives": [
-        "Locate a good tripwire installation spot on Factory",
-        "Locate a good tripwire installation spot on Customs"
+        "Locate a good tripwire installation spot in the breach room on Factory",
+        "Locate a good tripwire installation spot at the three-story dorm stairs on Customs"
       ],
       "objectiveDetails": [
         {
-          "text": "Locate a good tripwire installation spot on Factory",
+          "text": "Locate a good tripwire installation spot in the breach room on Factory",
           "category": "Locate",
           "maps": [
             "Factory"
@@ -6484,7 +6484,7 @@
           "raidRequired": true
         },
         {
-          "text": "Locate a good tripwire installation spot on Customs",
+          "text": "Locate a good tripwire installation spot at the three-story dorm stairs on Customs",
           "category": "Locate",
           "maps": [
             "Customs"
@@ -6507,7 +6507,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368339
+      "wikiRevision": 369181
     },
     {
       "id": "5d25e46e86f77409453bce7c",
@@ -8654,7 +8654,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368553
+      "wikiRevision": 369208
     },
     {
       "id": "6a4532e48e82d8ffea0c3eae",
@@ -8776,7 +8776,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368284
+      "wikiRevision": 369209
     },
     {
       "id": "5d25e44f86f77443e625e385",
@@ -8965,7 +8965,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368815
+      "wikiRevision": 369211
     },
     {
       "id": "5d25e45e86f77408251c4bfa",
@@ -9249,7 +9249,7 @@
       ],
       "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368283
+      "wikiRevision": 369168
     },
     {
       "id": "5d25e2c386f77443e7549029",
@@ -9294,7 +9294,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368816
+      "wikiRevision": 369212
     },
     {
       "id": "5d25e2ee86f77443e35162ea",
@@ -9307,7 +9307,7 @@
       "objectives": [
         "Locate and neutralize Shturman",
         "Search Shturman for his stash key",
-        "Hand over 1 Shturman's stash key to Jaeger"
+        "Hand over Shturman's stash key"
       ],
       "objectiveDetails": [
         {
@@ -9327,7 +9327,7 @@
           "raidRequired": true
         },
         {
-          "text": "Hand over 1 Shturman's stash key to Jaeger",
+          "text": "Hand over Shturman's stash key",
           "category": "Find / Hand over",
           "maps": [],
           "raidClass": "ANY_RAID",
@@ -9347,7 +9347,7 @@
       ],
       "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368285
+      "wikiRevision": 369182
     },
     {
       "id": "5d25d2c186f77443e35162e5",
@@ -10570,7 +10570,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368298
+      "wikiRevision": 369185
     },
     {
       "id": "5bc479e586f7747f376c7da3",
@@ -22065,7 +22065,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367715
+      "wikiRevision": 369158
     },
     {
       "id": "5c0bd94186f7747a727f09b2",
@@ -24315,7 +24315,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368412
+      "wikiRevision": 369156
     },
     {
       "id": "6761ff17cdc36bd66102e9d0",
@@ -27415,7 +27415,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367437
+      "wikiRevision": 369210
     },
     {
       "id": "671a59e43d73dac1360765cc",
