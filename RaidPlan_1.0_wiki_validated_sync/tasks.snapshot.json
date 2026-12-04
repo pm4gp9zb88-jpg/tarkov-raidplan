@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T04:55:49.089Z",
+  "generatedAt": "2026-12-04T05:54:36.853Z",
   "mode": "regular",
   "sources": [
     "json.tarkov.dev",
@@ -32377,7 +32377,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 365969
+      "wikiRevision": 369414
     },
     {
       "id": "67a0972e77dd677f600804bd",
