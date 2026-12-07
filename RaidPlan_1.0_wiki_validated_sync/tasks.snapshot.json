@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T14:22:03.283Z",
+  "generatedAt": "2026-12-07T16:56:11.717Z",
   "mode": "regular",
   "sources": [
     "json.tarkov.dev",
@@ -5266,7 +5266,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368588
+      "wikiRevision": 369947
     },
     {
       "id": "66058ccf06ef1d50a60c1f48",
@@ -5328,7 +5328,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368366
+      "wikiRevision": 369950
     },
     {
       "id": "61e6e60223374d168a4576a6",
@@ -5761,7 +5761,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368390
+      "wikiRevision": 369879
     },
     {
       "id": "6663148ed7f171c4c20226c1",
@@ -17906,7 +17906,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367469
+      "wikiRevision": 369880
     },
     {
       "id": "5a27b9de86f77464e5044585",
@@ -23573,7 +23573,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368321
+      "wikiRevision": 369958
     },
     {
       "id": "5ae448f286f77448d73c0131",
@@ -25108,7 +25108,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368268
+      "wikiRevision": 370099
     },
     {
       "id": "5c10f94386f774227172c572",
@@ -25908,7 +25908,7 @@
       "mapBoundMaps": [],
       "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368589
+      "wikiRevision": 369948
     },
     {
       "id": "66058cb7c7f3584787181476",
@@ -26213,7 +26213,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368595
+      "wikiRevision": 369949
     },
     {
       "id": "697895b6c639962b2e0cf268",
@@ -26253,7 +26253,7 @@
       "mapBoundMaps": [],
       "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368587
+      "wikiRevision": 369956
     },
     {
       "id": "69788c2bac719606e40b4e77",
@@ -26293,7 +26293,7 @@
       "mapBoundMaps": [],
       "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368579
+      "wikiRevision": 369954
     },
     {
       "id": "69788db3878a4385d10c0718",
@@ -26333,7 +26333,7 @@
       "mapBoundMaps": [],
       "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368580
+      "wikiRevision": 369955
     },
     {
       "id": "675c15fbf7da9792a4059871",
@@ -26458,7 +26458,7 @@
       "mapBoundMaps": [],
       "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368581
+      "wikiRevision": 369941
     },
     {
       "id": "66058cc208308761cf390993",
@@ -26498,7 +26498,7 @@
       "mapBoundMaps": [],
       "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368582
+      "wikiRevision": 369942
     },
     {
       "id": "66058cc5bb83da7ba474aba9",
@@ -26538,7 +26538,7 @@
       "mapBoundMaps": [],
       "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368583
+      "wikiRevision": 369944
     },
     {
       "id": "66058cc72cee99303f1ba069",
@@ -26586,7 +26586,7 @@
       "mapBoundMaps": [],
       "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368584
+      "wikiRevision": 369945
     },
     {
       "id": "66058cc9ae4719735349b9ea",
@@ -26626,7 +26626,7 @@
       "mapBoundMaps": [],
       "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368585
+      "wikiRevision": 369946
     },
     {
       "id": "69789418b2187365e70bb947",
@@ -26666,7 +26666,7 @@
       "mapBoundMaps": [],
       "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368586
+      "wikiRevision": 369953
     },
     {
       "id": "6a763df2161e4b45b1015663",
