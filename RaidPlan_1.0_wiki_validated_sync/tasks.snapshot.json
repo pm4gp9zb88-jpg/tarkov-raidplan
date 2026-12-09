@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T16:38:29.611Z",
+  "generatedAt": "2026-12-09T18:55:06.152Z",
   "mode": "regular",
   "sources": [
     "json.tarkov.dev",
@@ -8299,7 +8299,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368467
+      "wikiRevision": 370201
     },
     {
       "id": "63a88045abf76d719f42d715",
@@ -10362,7 +10362,7 @@
       "mapBoundMaps": [],
       "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368273
+      "wikiRevision": 370202
     },
     {
       "id": "5d25c81b86f77443e625dd71",
