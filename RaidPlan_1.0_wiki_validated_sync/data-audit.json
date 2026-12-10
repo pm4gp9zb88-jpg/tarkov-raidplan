@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-09T18:55:06.152Z",
+  "generatedAt": "2026-12-10T20:49:30.360Z",
   "summary": {
-    "tasks": 431,
+    "tasks": 437,
     "tasksWithCorrections": 0,
     "removedObjectives": 0,
-    "wordingMismatches": 139,
+    "wordingMismatches": 145,
     "wikiErrors": 0,
     "unparsedWikiPages": 0,
     "excludedNonRaidTasks": 75,
-    "mapBoundTasks": 347,
-    "anyRaidTasks": 84,
+    "mapBoundTasks": 352,
+    "anyRaidTasks": 85,
     "qaStatus": "pass",
-    "qaChecks": 3607,
+    "qaChecks": 3659,
     "qaCritical": 0,
     "qaWarnings": 0
   },
   "qa": {
     "status": "pass",
-    "checkCount": 3607,
+    "checkCount": 3659,
     "criticalCount": 0,
     "warningCount": 0,
     "issues": []
