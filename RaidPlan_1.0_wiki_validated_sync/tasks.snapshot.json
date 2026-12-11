@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-10T20:49:30.360Z",
+  "generatedAt": "2026-12-11T21:55:26.955Z",
   "mode": "regular",
   "sources": [
     "json.tarkov.dev",
     "escapefromtarkov.fandom.com"
   ],
-  "taskCount": 437,
+  "taskCount": 431,
   "excludedNonRaidCount": 75,
   "qa": {
     "status": "pass",
-    "checkCount": 3659,
+    "checkCount": 3607,
     "criticalCount": 0,
     "warningCount": 0
   },
@@ -3034,59 +3034,6 @@
       "raidRelevant": false,
       "taskRequirements": []
     },
-    "625d6ffaf7308432be1d44c5": {
-      "name": "Network Provider - Part 2",
-      "raidRelevant": true,
-      "taskRequirements": []
-    },
-    "625d6ffcaa168e51321d69d7": {
-      "name": "Assessment - Part 1",
-      "raidRelevant": true,
-      "taskRequirements": [
-        {
-          "taskId": "625d6ffaf7308432be1d44c5",
-          "statuses": [
-            "complete"
-          ]
-        }
-      ]
-    },
-    "625d6fff4149f1149b5b12c9": {
-      "name": "Assessment - Part 2",
-      "raidRelevant": true,
-      "taskRequirements": [
-        {
-          "taskId": "625d6ffcaa168e51321d69d7",
-          "statuses": [
-            "complete"
-          ]
-        }
-      ]
-    },
-    "625d7001c4874104f230c0c5": {
-      "name": "Assessment - Part 3",
-      "raidRelevant": true,
-      "taskRequirements": [
-        {
-          "taskId": "625d6fff4149f1149b5b12c9",
-          "statuses": [
-            "complete"
-          ]
-        }
-      ]
-    },
-    "625d70031ed3bb5bcc5bd9e5": {
-      "name": "Key to the Tower",
-      "raidRelevant": true,
-      "taskRequirements": [
-        {
-          "taskId": "625d7001c4874104f230c0c5",
-          "statuses": [
-            "complete"
-          ]
-        }
-      ]
-    },
     "626bd75b05f287031503c7f6": {
       "name": "Drug Trafficking",
       "raidRelevant": true,
@@ -4065,11 +4012,6 @@
     },
     "69ce1cfb298a6529b30d712b": {
       "name": "A Wedge Between Us",
-      "raidRelevant": true,
-      "taskRequirements": []
-    },
-    "6a39936fec86c6005a0656c1": {
-      "name": "Wild Wild Woods",
       "raidRelevant": true,
       "taskRequirements": []
     },
@@ -11037,47 +10979,6 @@
       "wikiRevision": 368369
     },
     {
-      "id": "6a39936fec86c6005a0656c1",
-      "name": "Wild Wild Woods",
-      "trader": "Jaeger",
-      "maps": [
-        "Any"
-      ],
-      "type": "Find / Hand over",
-      "objectives": [
-        "Find 12 Silver Badges in raid",
-        "Hand over 12 found in raid Silver Badges"
-      ],
-      "objectiveDetails": [
-        {
-          "text": "Find 12 Silver Badges in raid",
-          "category": "Find / Hand over",
-          "maps": [],
-          "raidClass": "ANY_RAID",
-          "raidRequired": true
-        },
-        {
-          "text": "Hand over 12 found in raid Silver Badges",
-          "category": "Find / Hand over",
-          "maps": [],
-          "raidClass": "NON_RAID",
-          "raidRequired": false
-        }
-      ],
-      "requirements": [],
-      "restrictions": [],
-      "fir": [],
-      "minLevel": 0,
-      "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Wild_Wild_Woods",
-      "taskRequirements": [],
-      "raidRelevant": true,
-      "raidClass": "ANY_RAID",
-      "mapBoundMaps": [],
-      "hasAnyRaidObjectives": true,
-      "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 366031
-    },
-    {
       "id": "675c1cf4a757ddd00404f0a3",
       "name": "Work Smarter",
       "trader": "Jaeger",
@@ -12085,7 +11986,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 369356
+      "wikiRevision": 370345
     },
     {
       "id": "63967028c4a91c5cb76abd81",
@@ -12278,225 +12179,6 @@
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
       "wikiRevision": 368075
-    },
-    {
-      "id": "625d6ffcaa168e51321d69d7",
-      "name": "Assessment - Part 1",
-      "trader": "Mechanic",
-      "maps": [
-        "Lighthouse"
-      ],
-      "type": "Kill",
-      "objectives": [
-        "Eliminate 15 PMC operatives near the Lighthouse peninsula"
-      ],
-      "objectiveDetails": [
-        {
-          "text": "Eliminate 15 PMC operatives near the Lighthouse peninsula",
-          "category": "Kill",
-          "maps": [
-            "Lighthouse"
-          ],
-          "raidClass": "MAP_BOUND",
-          "raidRequired": true
-        }
-      ],
-      "requirements": [],
-      "restrictions": [],
-      "fir": [],
-      "minLevel": 0,
-      "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Assessment_-_Part_1",
-      "taskRequirements": [
-        {
-          "taskId": "625d6ffaf7308432be1d44c5",
-          "statuses": [
-            "complete"
-          ]
-        }
-      ],
-      "raidRelevant": true,
-      "raidClass": "MAP_BOUND",
-      "mapBoundMaps": [
-        "Lighthouse"
-      ],
-      "hasAnyRaidObjectives": false,
-      "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 365218
-    },
-    {
-      "id": "625d6fff4149f1149b5b12c9",
-      "name": "Assessment - Part 2",
-      "trader": "Mechanic",
-      "maps": [
-        "Woods"
-      ],
-      "type": "Place",
-      "objectives": [
-        "Locate and mark the first bunker with an MS2000 marker on Woods",
-        "Locate and mark the second bunker with an MS2000 marker on Woods",
-        "Locate and mark the third bunker with an MS2000 marker on Woods",
-        "Locate and mark the fourth bunker with an MS2000 marker on Woods"
-      ],
-      "objectiveDetails": [
-        {
-          "text": "Locate and mark the first bunker with an MS2000 marker on Woods",
-          "category": "Place",
-          "maps": [
-            "Woods"
-          ],
-          "raidClass": "MAP_BOUND",
-          "raidRequired": true
-        },
-        {
-          "text": "Locate and mark the second bunker with an MS2000 marker on Woods",
-          "category": "Place",
-          "maps": [
-            "Woods"
-          ],
-          "raidClass": "MAP_BOUND",
-          "raidRequired": true
-        },
-        {
-          "text": "Locate and mark the third bunker with an MS2000 marker on Woods",
-          "category": "Place",
-          "maps": [
-            "Woods"
-          ],
-          "raidClass": "MAP_BOUND",
-          "raidRequired": true
-        },
-        {
-          "text": "Locate and mark the fourth bunker with an MS2000 marker on Woods",
-          "category": "Place",
-          "maps": [
-            "Woods"
-          ],
-          "raidClass": "MAP_BOUND",
-          "raidRequired": true
-        }
-      ],
-      "requirements": [
-        {
-          "kind": "item",
-          "name": "MS2000 Marker",
-          "qty": 4,
-          "slot": null,
-          "itemId": "",
-          "sourceObjective": "Locate and mark the first bunker with an MS2000 marker on Woods"
-        }
-      ],
-      "restrictions": [],
-      "fir": [],
-      "minLevel": 0,
-      "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Assessment_-_Part_2",
-      "taskRequirements": [
-        {
-          "taskId": "625d6ffcaa168e51321d69d7",
-          "statuses": [
-            "complete"
-          ]
-        }
-      ],
-      "raidRelevant": true,
-      "raidClass": "MAP_BOUND",
-      "mapBoundMaps": [
-        "Woods"
-      ],
-      "hasAnyRaidObjectives": false,
-      "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 365219
-    },
-    {
-      "id": "625d7001c4874104f230c0c5",
-      "name": "Assessment - Part 3",
-      "trader": "Mechanic",
-      "maps": [
-        "The Lab"
-      ],
-      "type": "Kill / Find / Hand over",
-      "objectives": [
-        "Eliminate 7 Raiders in The Lab",
-        "Find 15 SJ1 TGLabs combat stimulant injector in raid",
-        "Find 5 SJ6 TGLabs combat stimulant injector in raid",
-        "Find 1 SJ9 TGLabs combat stimulant injector in raid",
-        "Hand over 15 SJ1 TGLabs combat stimulant injector to Mechanic",
-        "Hand over 5 SJ6 TGLabs combat stimulant injector to Mechanic",
-        "Hand over 1 SJ9 TGLabs combat stimulant injector to Mechanic"
-      ],
-      "objectiveDetails": [
-        {
-          "text": "Eliminate 7 Raiders in The Lab",
-          "category": "Kill",
-          "maps": [
-            "The Lab"
-          ],
-          "raidClass": "MAP_BOUND",
-          "raidRequired": true
-        },
-        {
-          "text": "Find 15 SJ1 TGLabs combat stimulant injector in raid",
-          "category": "Find / Hand over",
-          "maps": [],
-          "raidClass": "ANY_RAID",
-          "raidRequired": true
-        },
-        {
-          "text": "Find 5 SJ6 TGLabs combat stimulant injector in raid",
-          "category": "Find / Hand over",
-          "maps": [],
-          "raidClass": "ANY_RAID",
-          "raidRequired": true
-        },
-        {
-          "text": "Find 1 SJ9 TGLabs combat stimulant injector in raid",
-          "category": "Find / Hand over",
-          "maps": [],
-          "raidClass": "ANY_RAID",
-          "raidRequired": true
-        },
-        {
-          "text": "Hand over 15 SJ1 TGLabs combat stimulant injector to Mechanic",
-          "category": "Find / Hand over",
-          "maps": [],
-          "raidClass": "NON_RAID",
-          "raidRequired": false
-        },
-        {
-          "text": "Hand over 5 SJ6 TGLabs combat stimulant injector to Mechanic",
-          "category": "Find / Hand over",
-          "maps": [],
-          "raidClass": "NON_RAID",
-          "raidRequired": false
-        },
-        {
-          "text": "Hand over 1 SJ9 TGLabs combat stimulant injector to Mechanic",
-          "category": "Find / Hand over",
-          "maps": [],
-          "raidClass": "NON_RAID",
-          "raidRequired": false
-        }
-      ],
-      "requirements": [],
-      "restrictions": [],
-      "fir": [],
-      "minLevel": 0,
-      "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Assessment_-_Part_3",
-      "taskRequirements": [
-        {
-          "taskId": "625d6fff4149f1149b5b12c9",
-          "statuses": [
-            "complete"
-          ]
-        }
-      ],
-      "raidRelevant": true,
-      "raidClass": "MAP_BOUND",
-      "mapBoundMaps": [
-        "The Lab"
-      ],
-      "hasAnyRaidObjectives": true,
-      "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 365220
     },
     {
       "id": "6089736efa70fc097863b8f6",
@@ -13585,138 +13267,6 @@
       "wikiRevision": 367996
     },
     {
-      "id": "625d70031ed3bb5bcc5bd9e5",
-      "name": "Key to the Tower",
-      "trader": "Mechanic",
-      "maps": [
-        "Lighthouse"
-      ],
-      "type": "Find / Hand over",
-      "objectives": [
-        "Find 2 Pieces of plexiglass in raid",
-        "Find 1 Insulating tape in raid",
-        "Find 2 Military circuit boards in raid",
-        "Find 1 Military COFDM Wireless Signal Transmitter in raid",
-        "Find 1 Working LCD in raid",
-        "Obtain 1 Radio transmitter body on Lighthouse",
-        "Hand over 2 Pieces of plexiglass to Mechanic",
-        "Hand over 1 Insulating tape to Mechanic",
-        "Hand over 2 Military circuit boards to Mechanic",
-        "Hand over 1 Military COFDM Wireless Signal Transmitter to Mechanic",
-        "Hand over 1 Working LCD to Mechanic",
-        "Hand over 1 Radio transmitter body to Mechanic"
-      ],
-      "objectiveDetails": [
-        {
-          "text": "Find 2 Pieces of plexiglass in raid",
-          "category": "Find / Hand over",
-          "maps": [],
-          "raidClass": "ANY_RAID",
-          "raidRequired": true
-        },
-        {
-          "text": "Find 1 Insulating tape in raid",
-          "category": "Find / Hand over",
-          "maps": [],
-          "raidClass": "ANY_RAID",
-          "raidRequired": true
-        },
-        {
-          "text": "Find 2 Military circuit boards in raid",
-          "category": "Find / Hand over",
-          "maps": [],
-          "raidClass": "ANY_RAID",
-          "raidRequired": true
-        },
-        {
-          "text": "Find 1 Military COFDM Wireless Signal Transmitter in raid",
-          "category": "Find / Hand over",
-          "maps": [],
-          "raidClass": "ANY_RAID",
-          "raidRequired": true
-        },
-        {
-          "text": "Find 1 Working LCD in raid",
-          "category": "Find / Hand over",
-          "maps": [],
-          "raidClass": "ANY_RAID",
-          "raidRequired": true
-        },
-        {
-          "text": "Obtain 1 Radio transmitter body on Lighthouse",
-          "category": "Other",
-          "maps": [
-            "Lighthouse"
-          ],
-          "raidClass": "MAP_BOUND",
-          "raidRequired": true
-        },
-        {
-          "text": "Hand over 2 Pieces of plexiglass to Mechanic",
-          "category": "Find / Hand over",
-          "maps": [],
-          "raidClass": "NON_RAID",
-          "raidRequired": false
-        },
-        {
-          "text": "Hand over 1 Insulating tape to Mechanic",
-          "category": "Find / Hand over",
-          "maps": [],
-          "raidClass": "NON_RAID",
-          "raidRequired": false
-        },
-        {
-          "text": "Hand over 2 Military circuit boards to Mechanic",
-          "category": "Find / Hand over",
-          "maps": [],
-          "raidClass": "NON_RAID",
-          "raidRequired": false
-        },
-        {
-          "text": "Hand over 1 Military COFDM Wireless Signal Transmitter to Mechanic",
-          "category": "Find / Hand over",
-          "maps": [],
-          "raidClass": "NON_RAID",
-          "raidRequired": false
-        },
-        {
-          "text": "Hand over 1 Working LCD to Mechanic",
-          "category": "Find / Hand over",
-          "maps": [],
-          "raidClass": "NON_RAID",
-          "raidRequired": false
-        },
-        {
-          "text": "Hand over 1 Radio transmitter body to Mechanic",
-          "category": "Find / Hand over",
-          "maps": [],
-          "raidClass": "NON_RAID",
-          "raidRequired": false
-        }
-      ],
-      "requirements": [],
-      "restrictions": [],
-      "fir": [],
-      "minLevel": 0,
-      "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Key_to_the_Tower",
-      "taskRequirements": [
-        {
-          "taskId": "625d7001c4874104f230c0c5",
-          "statuses": [
-            "complete"
-          ]
-        }
-      ],
-      "raidRelevant": true,
-      "raidClass": "MAP_BOUND",
-      "mapBoundMaps": [
-        "Lighthouse"
-      ],
-      "hasAnyRaidObjectives": true,
-      "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 365578
-    },
-    {
       "id": "67a0964e972c11a3f507731b",
       "name": "Needle in a Haystack",
       "trader": "Mechanic",
@@ -13815,73 +13365,6 @@
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
       "wikiRevision": 368080
-    },
-    {
-      "id": "625d6ffaf7308432be1d44c5",
-      "name": "Network Provider - Part 2",
-      "trader": "Mechanic",
-      "maps": [
-        "Lighthouse"
-      ],
-      "type": "Place",
-      "objectives": [
-        "Set up the radio repeater inside the MI-8 helicopter at the water treatment plant on Lighthouse",
-        "Set up the radio repeater inside the abandoned USEC cottage on Lighthouse",
-        "Set up the radio repeater at a high elevation overlooking the lighthouse on Lighthouse",
-        "Set up the radio repeater on the roof of the sunken building at the shore on Lighthouse"
-      ],
-      "objectiveDetails": [
-        {
-          "text": "Set up the radio repeater inside the MI-8 helicopter at the water treatment plant on Lighthouse",
-          "category": "Place",
-          "maps": [
-            "Lighthouse"
-          ],
-          "raidClass": "MAP_BOUND",
-          "raidRequired": true
-        },
-        {
-          "text": "Set up the radio repeater inside the abandoned USEC cottage on Lighthouse",
-          "category": "Other",
-          "maps": [
-            "Lighthouse"
-          ],
-          "raidClass": "MAP_BOUND",
-          "raidRequired": true
-        },
-        {
-          "text": "Set up the radio repeater at a high elevation overlooking the lighthouse on Lighthouse",
-          "category": "Other",
-          "maps": [
-            "Lighthouse"
-          ],
-          "raidClass": "MAP_BOUND",
-          "raidRequired": true
-        },
-        {
-          "text": "Set up the radio repeater on the roof of the sunken building at the shore on Lighthouse",
-          "category": "Other",
-          "maps": [
-            "Lighthouse"
-          ],
-          "raidClass": "MAP_BOUND",
-          "raidRequired": true
-        }
-      ],
-      "requirements": [],
-      "restrictions": [],
-      "fir": [],
-      "minLevel": 0,
-      "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Network_Provider_-_Part_2",
-      "taskRequirements": [],
-      "raidRelevant": true,
-      "raidClass": "MAP_BOUND",
-      "mapBoundMaps": [
-        "Lighthouse"
-      ],
-      "hasAnyRaidObjectives": false,
-      "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 365634
     },
     {
       "id": "67a0970744893b9f3f0d9b68",
