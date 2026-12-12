@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T21:55:26.955Z",
+  "generatedAt": "2026-12-12T20:41:28.895Z",
   "mode": "regular",
   "sources": [
     "json.tarkov.dev",
@@ -32448,11 +32448,12 @@
       "maps": [
         "Streets of Tarkov"
       ],
-      "type": "Locate / Find / Hand over",
+      "type": "Locate / Find / Hand over / Kill",
       "objectives": [
         "Locate the chemical laboratory on Streets of Tarkov",
         "Obtain the container with drug samples",
-        "Hand over the container"
+        "Hand over the container",
+        "Eliminate 10 Scavs on Streets of Tarkov"
       ],
       "objectiveDetails": [
         {
@@ -32479,6 +32480,15 @@
           "maps": [],
           "raidClass": "NON_RAID",
           "raidRequired": false
+        },
+        {
+          "text": "Eliminate 10 Scavs on Streets of Tarkov",
+          "category": "Kill",
+          "maps": [
+            "Streets of Tarkov"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
         }
       ],
       "requirements": [],
@@ -32494,7 +32504,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 366010
+      "wikiRevision": 370420
     },
     {
       "id": "69ce204c8702b378f9091e4b",
