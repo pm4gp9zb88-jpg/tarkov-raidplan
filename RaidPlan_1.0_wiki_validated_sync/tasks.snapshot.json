@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T20:41:28.895Z",
+  "generatedAt": "2026-12-13T19:53:42.879Z",
   "mode": "regular",
   "sources": [
     "json.tarkov.dev",
@@ -6050,7 +6050,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368346
+      "wikiRevision": 370508
     },
     {
       "id": "600302d73b897b11364cd161",
@@ -6697,7 +6697,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368296
+      "wikiRevision": 370578
     },
     {
       "id": "5d25e4ad86f77443e625e387",
@@ -12593,7 +12593,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368060
+      "wikiRevision": 370561
     },
     {
       "id": "6179b3a12153c15e937d52bc",
@@ -23573,7 +23573,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 369958
+      "wikiRevision": 370502
     },
     {
       "id": "5ae448f286f77448d73c0131",
@@ -24593,7 +24593,7 @@
       ],
       "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368415
+      "wikiRevision": 370528
     },
     {
       "id": "65802b627b44fa5e14638899",
