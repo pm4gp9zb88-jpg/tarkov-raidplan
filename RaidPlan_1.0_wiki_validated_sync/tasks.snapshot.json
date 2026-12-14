@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T19:53:42.879Z",
+  "generatedAt": "2026-12-14T22:28:11.835Z",
   "mode": "regular",
   "sources": [
     "json.tarkov.dev",
@@ -4764,10 +4764,10 @@
       "name": "Stick to It",
       "trader": "BTR Driver",
       "maps": [
-        "Customs",
-        "Shoreline",
         "Lighthouse",
+        "Shoreline",
         "Woods",
+        "Customs",
         "Icebreaker"
       ],
       "type": "Kill",
@@ -4779,10 +4779,10 @@
           "text": "Eliminate 30 Rogues",
           "category": "Kill",
           "maps": [
-            "Customs",
-            "Shoreline",
             "Lighthouse",
+            "Shoreline",
             "Woods",
+            "Customs",
             "Icebreaker"
           ],
           "raidClass": "MAP_BOUND",
@@ -4798,10 +4798,10 @@
       "raidRelevant": true,
       "raidClass": "MAP_BOUND",
       "mapBoundMaps": [
-        "Customs",
-        "Shoreline",
         "Lighthouse",
+        "Shoreline",
         "Woods",
+        "Customs",
         "Icebreaker"
       ],
       "hasAnyRaidObjectives": false,
@@ -4861,13 +4861,13 @@
         "Reserve",
         "Woods",
         "Lighthouse",
-        "Factory",
         "Interchange",
-        "Ground Zero Tutorial",
-        "Icebreaker",
-        "Night Factory",
         "Shoreline",
-        "Streets of Tarkov"
+        "Streets of Tarkov",
+        "Factory",
+        "Night Factory",
+        "Ground Zero Tutorial",
+        "Icebreaker"
       ],
       "type": "Locate / Kill / Survive",
       "objectives": [
@@ -4971,17 +4971,17 @@
           "text": "Eliminate 10 Scavs while completing the other objectives",
           "category": "Kill",
           "maps": [
-            "Factory",
             "Interchange",
-            "Reserve",
-            "Customs",
-            "Ground Zero Tutorial",
-            "Icebreaker",
-            "Night Factory",
-            "Shoreline",
             "Lighthouse",
+            "Reserve",
+            "Shoreline",
+            "Streets of Tarkov",
             "Woods",
-            "Streets of Tarkov"
+            "Customs",
+            "Factory",
+            "Night Factory",
+            "Ground Zero Tutorial",
+            "Icebreaker"
           ],
           "raidClass": "MAP_BOUND",
           "raidRequired": true
@@ -5013,13 +5013,13 @@
         "Reserve",
         "Woods",
         "Lighthouse",
-        "Factory",
         "Interchange",
-        "Ground Zero Tutorial",
-        "Icebreaker",
-        "Night Factory",
         "Shoreline",
-        "Streets of Tarkov"
+        "Streets of Tarkov",
+        "Factory",
+        "Night Factory",
+        "Ground Zero Tutorial",
+        "Icebreaker"
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
@@ -5034,13 +5034,13 @@
         "Reserve",
         "Woods",
         "Lighthouse",
-        "Factory",
         "Interchange",
-        "Ground Zero Tutorial",
-        "Icebreaker",
-        "Night Factory",
         "Shoreline",
-        "Streets of Tarkov"
+        "Streets of Tarkov",
+        "Factory",
+        "Night Factory",
+        "Ground Zero Tutorial",
+        "Icebreaker"
       ],
       "type": "Locate / Kill / Survive",
       "objectives": [
@@ -5144,17 +5144,17 @@
           "text": "Eliminate 10 Scavs while completing the other objectives",
           "category": "Kill",
           "maps": [
-            "Factory",
             "Interchange",
-            "Reserve",
-            "Customs",
-            "Ground Zero Tutorial",
-            "Icebreaker",
-            "Night Factory",
-            "Shoreline",
             "Lighthouse",
+            "Reserve",
+            "Shoreline",
+            "Streets of Tarkov",
             "Woods",
-            "Streets of Tarkov"
+            "Customs",
+            "Factory",
+            "Night Factory",
+            "Ground Zero Tutorial",
+            "Icebreaker"
           ],
           "raidClass": "MAP_BOUND",
           "raidRequired": true
@@ -5186,13 +5186,13 @@
         "Reserve",
         "Woods",
         "Lighthouse",
-        "Factory",
         "Interchange",
-        "Ground Zero Tutorial",
-        "Icebreaker",
-        "Night Factory",
         "Shoreline",
-        "Streets of Tarkov"
+        "Streets of Tarkov",
+        "Factory",
+        "Night Factory",
+        "Ground Zero Tutorial",
+        "Icebreaker"
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
@@ -7122,11 +7122,11 @@
       "name": "Stray Dogs",
       "trader": "Jaeger",
       "maps": [
-        "Customs",
-        "Icebreaker",
-        "Shoreline",
         "Lighthouse",
-        "Woods"
+        "Shoreline",
+        "Woods",
+        "Customs",
+        "Icebreaker"
       ],
       "type": "Kill",
       "objectives": [
@@ -7139,11 +7139,11 @@
           "text": "Locate and eliminate Knight (in one raid)",
           "category": "Kill",
           "maps": [
-            "Customs",
-            "Icebreaker",
-            "Shoreline",
             "Lighthouse",
-            "Woods"
+            "Shoreline",
+            "Woods",
+            "Customs",
+            "Icebreaker"
           ],
           "raidClass": "MAP_BOUND",
           "raidRequired": true
@@ -7152,10 +7152,10 @@
           "text": "Locate and eliminate Big Pipe (in one raid)",
           "category": "Kill",
           "maps": [
-            "Customs",
-            "Shoreline",
             "Lighthouse",
-            "Woods"
+            "Shoreline",
+            "Woods",
+            "Customs"
           ],
           "raidClass": "MAP_BOUND",
           "raidRequired": true
@@ -7164,10 +7164,10 @@
           "text": "Locate and eliminate Birdeye (in one raid)",
           "category": "Kill",
           "maps": [
-            "Customs",
-            "Shoreline",
             "Lighthouse",
-            "Woods"
+            "Shoreline",
+            "Woods",
+            "Customs"
           ],
           "raidClass": "MAP_BOUND",
           "raidRequired": true
@@ -7182,11 +7182,11 @@
       "raidRelevant": true,
       "raidClass": "MAP_BOUND",
       "mapBoundMaps": [
-        "Customs",
-        "Icebreaker",
-        "Shoreline",
         "Lighthouse",
-        "Woods"
+        "Shoreline",
+        "Woods",
+        "Customs",
+        "Icebreaker"
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
@@ -8966,8 +8966,8 @@
       "name": "The Huntsman Path - Liberation",
       "trader": "Jaeger",
       "maps": [
-        "The Lab",
         "Reserve",
+        "The Lab",
         "The Lab (Dark)"
       ],
       "type": "Kill",
@@ -8979,8 +8979,8 @@
           "text": "Eliminate 6 Raiders",
           "category": "Kill",
           "maps": [
-            "The Lab",
             "Reserve",
+            "The Lab",
             "The Lab (Dark)"
           ],
           "raidClass": "MAP_BOUND",
@@ -8996,8 +8996,8 @@
       "raidRelevant": true,
       "raidClass": "MAP_BOUND",
       "mapBoundMaps": [
-        "The Lab",
         "Reserve",
+        "The Lab",
         "The Lab (Dark)"
       ],
       "hasAnyRaidObjectives": false,
@@ -10369,17 +10369,17 @@
       "name": "The Survivalist Path - Wounded Beast",
       "trader": "Jaeger",
       "maps": [
-        "Factory",
         "Interchange",
-        "Reserve",
-        "Customs",
-        "Ground Zero Tutorial",
-        "Icebreaker",
-        "Night Factory",
-        "Shoreline",
         "Lighthouse",
+        "Reserve",
+        "Shoreline",
+        "Streets of Tarkov",
         "Woods",
-        "Streets of Tarkov"
+        "Customs",
+        "Factory",
+        "Night Factory",
+        "Ground Zero Tutorial",
+        "Icebreaker"
       ],
       "type": "Kill",
       "objectives": [
@@ -10390,17 +10390,17 @@
           "text": "Eliminate 3 Scavs while suffering from pain effect",
           "category": "Kill",
           "maps": [
-            "Factory",
             "Interchange",
-            "Reserve",
-            "Customs",
-            "Ground Zero Tutorial",
-            "Icebreaker",
-            "Night Factory",
-            "Shoreline",
             "Lighthouse",
+            "Reserve",
+            "Shoreline",
+            "Streets of Tarkov",
             "Woods",
-            "Streets of Tarkov"
+            "Customs",
+            "Factory",
+            "Night Factory",
+            "Ground Zero Tutorial",
+            "Icebreaker"
           ],
           "raidClass": "MAP_BOUND",
           "raidRequired": true
@@ -10422,17 +10422,17 @@
       "raidRelevant": true,
       "raidClass": "MAP_BOUND",
       "mapBoundMaps": [
-        "Factory",
         "Interchange",
-        "Reserve",
-        "Customs",
-        "Ground Zero Tutorial",
-        "Icebreaker",
-        "Night Factory",
-        "Shoreline",
         "Lighthouse",
+        "Reserve",
+        "Shoreline",
+        "Streets of Tarkov",
         "Woods",
-        "Streets of Tarkov"
+        "Customs",
+        "Factory",
+        "Night Factory",
+        "Ground Zero Tutorial",
+        "Icebreaker"
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
@@ -10496,16 +10496,16 @@
       "trader": "Jaeger",
       "maps": [
         "Streets of Tarkov",
-        "Factory",
         "Interchange",
-        "Reserve",
-        "Customs",
-        "Ground Zero Tutorial",
-        "Icebreaker",
-        "Night Factory",
-        "Shoreline",
         "Lighthouse",
-        "Woods"
+        "Reserve",
+        "Shoreline",
+        "Woods",
+        "Customs",
+        "Factory",
+        "Night Factory",
+        "Ground Zero Tutorial",
+        "Icebreaker"
       ],
       "type": "Kill",
       "objectives": [
@@ -10517,16 +10517,16 @@
           "category": "Kill",
           "maps": [
             "Streets of Tarkov",
-            "Factory",
             "Interchange",
-            "Reserve",
-            "Customs",
-            "Ground Zero Tutorial",
-            "Icebreaker",
-            "Night Factory",
-            "Shoreline",
             "Lighthouse",
-            "Woods"
+            "Reserve",
+            "Shoreline",
+            "Woods",
+            "Customs",
+            "Factory",
+            "Night Factory",
+            "Ground Zero Tutorial",
+            "Icebreaker"
           ],
           "raidClass": "MAP_BOUND",
           "raidRequired": true
@@ -10551,16 +10551,16 @@
       "raidClass": "MAP_BOUND",
       "mapBoundMaps": [
         "Streets of Tarkov",
-        "Factory",
         "Interchange",
-        "Reserve",
-        "Customs",
-        "Ground Zero Tutorial",
-        "Icebreaker",
-        "Night Factory",
-        "Shoreline",
         "Lighthouse",
-        "Woods"
+        "Reserve",
+        "Shoreline",
+        "Woods",
+        "Customs",
+        "Factory",
+        "Night Factory",
+        "Ground Zero Tutorial",
+        "Icebreaker"
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
@@ -20042,10 +20042,10 @@
       "trader": "Prapor",
       "maps": [
         "Ground Zero 21+",
-        "Customs",
-        "Night Factory",
         "Shoreline",
-        "Woods"
+        "Woods",
+        "Customs",
+        "Night Factory"
       ],
       "type": "Kill",
       "objectives": [
@@ -20057,10 +20057,10 @@
           "category": "Kill",
           "maps": [
             "Ground Zero 21+",
-            "Customs",
-            "Night Factory",
             "Shoreline",
-            "Woods"
+            "Woods",
+            "Customs",
+            "Night Factory"
           ],
           "raidClass": "MAP_BOUND",
           "raidRequired": true
@@ -20093,10 +20093,10 @@
       "raidClass": "MAP_BOUND",
       "mapBoundMaps": [
         "Ground Zero 21+",
-        "Customs",
-        "Night Factory",
         "Shoreline",
-        "Woods"
+        "Woods",
+        "Customs",
+        "Night Factory"
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
@@ -20148,17 +20148,17 @@
       "name": "Intimidator",
       "trader": "Prapor",
       "maps": [
-        "Factory",
         "Interchange",
-        "Reserve",
-        "Customs",
-        "Ground Zero Tutorial",
-        "Icebreaker",
-        "Night Factory",
-        "Shoreline",
         "Lighthouse",
+        "Reserve",
+        "Shoreline",
+        "Streets of Tarkov",
         "Woods",
-        "Streets of Tarkov"
+        "Customs",
+        "Factory",
+        "Night Factory",
+        "Ground Zero Tutorial",
+        "Icebreaker"
       ],
       "type": "Kill",
       "objectives": [
@@ -20169,17 +20169,17 @@
           "text": "Eliminate 40 Scavs with headshots",
           "category": "Kill",
           "maps": [
-            "Factory",
             "Interchange",
-            "Reserve",
-            "Customs",
-            "Ground Zero Tutorial",
-            "Icebreaker",
-            "Night Factory",
-            "Shoreline",
             "Lighthouse",
+            "Reserve",
+            "Shoreline",
+            "Streets of Tarkov",
             "Woods",
-            "Streets of Tarkov"
+            "Customs",
+            "Factory",
+            "Night Factory",
+            "Ground Zero Tutorial",
+            "Icebreaker"
           ],
           "raidClass": "MAP_BOUND",
           "raidRequired": true
@@ -20194,17 +20194,17 @@
       "raidRelevant": true,
       "raidClass": "MAP_BOUND",
       "mapBoundMaps": [
-        "Factory",
         "Interchange",
-        "Reserve",
-        "Customs",
-        "Ground Zero Tutorial",
-        "Icebreaker",
-        "Night Factory",
-        "Shoreline",
         "Lighthouse",
+        "Reserve",
+        "Shoreline",
+        "Streets of Tarkov",
         "Woods",
-        "Streets of Tarkov"
+        "Customs",
+        "Factory",
+        "Night Factory",
+        "Ground Zero Tutorial",
+        "Icebreaker"
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
@@ -21827,17 +21827,17 @@
       "name": "The Punisher - Part 5",
       "trader": "Prapor",
       "maps": [
-        "Factory",
         "Interchange",
-        "Reserve",
-        "Customs",
-        "Ground Zero Tutorial",
-        "Icebreaker",
-        "Night Factory",
-        "Shoreline",
         "Lighthouse",
+        "Reserve",
+        "Shoreline",
+        "Streets of Tarkov",
         "Woods",
-        "Streets of Tarkov"
+        "Customs",
+        "Factory",
+        "Night Factory",
+        "Ground Zero Tutorial",
+        "Icebreaker"
       ],
       "type": "Find / Hand over / Kill",
       "objectives": [
@@ -21904,17 +21904,17 @@
           "text": "Eliminate 20 Scavs with Light machine guns",
           "category": "Kill",
           "maps": [
-            "Factory",
             "Interchange",
-            "Reserve",
-            "Customs",
-            "Ground Zero Tutorial",
-            "Icebreaker",
-            "Night Factory",
-            "Shoreline",
             "Lighthouse",
+            "Reserve",
+            "Shoreline",
+            "Streets of Tarkov",
             "Woods",
-            "Streets of Tarkov"
+            "Customs",
+            "Factory",
+            "Night Factory",
+            "Ground Zero Tutorial",
+            "Icebreaker"
           ],
           "raidClass": "MAP_BOUND",
           "raidRequired": true
@@ -21936,17 +21936,17 @@
       "raidRelevant": true,
       "raidClass": "MAP_BOUND",
       "mapBoundMaps": [
-        "Factory",
         "Interchange",
-        "Reserve",
-        "Customs",
-        "Ground Zero Tutorial",
-        "Icebreaker",
-        "Night Factory",
-        "Shoreline",
         "Lighthouse",
+        "Reserve",
+        "Shoreline",
+        "Streets of Tarkov",
         "Woods",
-        "Streets of Tarkov"
+        "Customs",
+        "Factory",
+        "Night Factory",
+        "Ground Zero Tutorial",
+        "Icebreaker"
       ],
       "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
@@ -22007,8 +22007,8 @@
             "Icebreaker",
             "Reserve",
             "Interchange",
-            "Shoreline",
             "Lighthouse",
+            "Shoreline",
             "Woods",
             "Factory",
             "Night Factory",
@@ -23331,8 +23331,8 @@
       "name": "Drip-Out - Part 1",
       "trader": "Ragman",
       "maps": [
-        "The Lab",
         "Reserve",
+        "The Lab",
         "The Lab (Dark)"
       ],
       "type": "Kill / Find / Hand over",
@@ -23345,8 +23345,8 @@
           "text": "Eliminate 100 Raiders",
           "category": "Kill",
           "maps": [
-            "The Lab",
             "Reserve",
+            "The Lab",
             "The Lab (Dark)"
           ],
           "raidClass": "MAP_BOUND",
@@ -23369,8 +23369,8 @@
       "raidRelevant": true,
       "raidClass": "MAP_BOUND",
       "mapBoundMaps": [
-        "The Lab",
         "Reserve",
+        "The Lab",
         "The Lab (Dark)"
       ],
       "hasAnyRaidObjectives": false,
@@ -23382,8 +23382,8 @@
       "name": "Drip-Out - Part 1",
       "trader": "Ragman",
       "maps": [
-        "The Lab",
         "Reserve",
+        "The Lab",
         "The Lab (Dark)"
       ],
       "type": "Kill / Find / Hand over",
@@ -23396,8 +23396,8 @@
           "text": "Eliminate 100 Raiders",
           "category": "Kill",
           "maps": [
-            "The Lab",
             "Reserve",
+            "The Lab",
             "The Lab (Dark)"
           ],
           "raidClass": "MAP_BOUND",
@@ -23420,8 +23420,8 @@
       "raidRelevant": true,
       "raidClass": "MAP_BOUND",
       "mapBoundMaps": [
-        "The Lab",
         "Reserve",
+        "The Lab",
         "The Lab (Dark)"
       ],
       "hasAnyRaidObjectives": false,
@@ -23435,9 +23435,9 @@
       "maps": [
         "Icebreaker",
         "Lighthouse",
-        "Customs",
         "Shoreline",
-        "Woods"
+        "Woods",
+        "Customs"
       ],
       "type": "Kill / Find / Hand over",
       "objectives": [
@@ -23451,9 +23451,9 @@
           "maps": [
             "Icebreaker",
             "Lighthouse",
-            "Customs",
             "Shoreline",
-            "Woods"
+            "Woods",
+            "Customs"
           ],
           "raidClass": "MAP_BOUND",
           "raidRequired": true
@@ -23477,9 +23477,9 @@
       "mapBoundMaps": [
         "Icebreaker",
         "Lighthouse",
-        "Customs",
         "Shoreline",
-        "Woods"
+        "Woods",
+        "Customs"
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
@@ -24205,17 +24205,17 @@
       "name": "New Beginning",
       "trader": "Ragman",
       "maps": [
-        "Factory",
         "Interchange",
+        "Lighthouse",
         "Reserve",
+        "Shoreline",
+        "Streets of Tarkov",
+        "Woods",
         "Customs",
+        "Factory",
+        "Night Factory",
         "Ground Zero Tutorial",
         "Icebreaker",
-        "Night Factory",
-        "Shoreline",
-        "Lighthouse",
-        "Woods",
-        "Streets of Tarkov",
         "The Lab"
       ],
       "type": "Kill / Survive / Find / Hand over",
@@ -24232,17 +24232,17 @@
           "text": "Eliminate 50 Scavs",
           "category": "Kill",
           "maps": [
-            "Factory",
             "Interchange",
-            "Reserve",
-            "Customs",
-            "Ground Zero Tutorial",
-            "Icebreaker",
-            "Night Factory",
-            "Shoreline",
             "Lighthouse",
+            "Reserve",
+            "Shoreline",
+            "Streets of Tarkov",
             "Woods",
-            "Streets of Tarkov"
+            "Customs",
+            "Factory",
+            "Night Factory",
+            "Ground Zero Tutorial",
+            "Icebreaker"
           ],
           "raidClass": "MAP_BOUND",
           "raidRequired": true
@@ -24294,17 +24294,17 @@
       "raidRelevant": true,
       "raidClass": "MAP_BOUND",
       "mapBoundMaps": [
-        "Factory",
         "Interchange",
+        "Lighthouse",
         "Reserve",
+        "Shoreline",
+        "Streets of Tarkov",
+        "Woods",
         "Customs",
+        "Factory",
+        "Night Factory",
         "Ground Zero Tutorial",
         "Icebreaker",
-        "Night Factory",
-        "Shoreline",
-        "Lighthouse",
-        "Woods",
-        "Streets of Tarkov",
         "The Lab"
       ],
       "hasAnyRaidObjectives": false,
@@ -25915,17 +25915,17 @@
       "name": "Balancing - Part 1 [PVP ZONE]",
       "trader": "Ref",
       "maps": [
-        "Factory",
         "Interchange",
-        "Reserve",
-        "Customs",
-        "Ground Zero Tutorial",
-        "Icebreaker",
-        "Night Factory",
-        "Shoreline",
         "Lighthouse",
+        "Reserve",
+        "Shoreline",
+        "Streets of Tarkov",
         "Woods",
-        "Streets of Tarkov"
+        "Customs",
+        "Factory",
+        "Night Factory",
+        "Ground Zero Tutorial",
+        "Icebreaker"
       ],
       "type": "Kill",
       "objectives": [
@@ -25936,17 +25936,17 @@
           "text": "Eliminate 5 Scavs while using a Steyr AUG on any location",
           "category": "Kill",
           "maps": [
-            "Factory",
             "Interchange",
-            "Reserve",
-            "Customs",
-            "Ground Zero Tutorial",
-            "Icebreaker",
-            "Night Factory",
-            "Shoreline",
             "Lighthouse",
+            "Reserve",
+            "Shoreline",
+            "Streets of Tarkov",
             "Woods",
-            "Streets of Tarkov"
+            "Customs",
+            "Factory",
+            "Night Factory",
+            "Ground Zero Tutorial",
+            "Icebreaker"
           ],
           "raidClass": "MAP_BOUND",
           "raidRequired": true
@@ -25968,17 +25968,17 @@
       "raidRelevant": true,
       "raidClass": "MAP_BOUND",
       "mapBoundMaps": [
-        "Factory",
         "Interchange",
-        "Reserve",
-        "Customs",
-        "Ground Zero Tutorial",
-        "Icebreaker",
-        "Night Factory",
-        "Shoreline",
         "Lighthouse",
+        "Reserve",
+        "Shoreline",
+        "Streets of Tarkov",
         "Woods",
-        "Streets of Tarkov"
+        "Customs",
+        "Factory",
+        "Night Factory",
+        "Ground Zero Tutorial",
+        "Icebreaker"
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
