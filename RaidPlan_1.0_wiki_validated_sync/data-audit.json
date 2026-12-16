@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-14T22:28:11.835Z",
+  "generatedAt": "2026-12-16T01:06:38.848Z",
   "summary": {
     "tasks": 431,
     "tasksWithCorrections": 0,
     "removedObjectives": 0,
-    "wordingMismatches": 139,
+    "wordingMismatches": 138,
     "wikiErrors": 0,
     "unparsedWikiPages": 0,
     "excludedNonRaidTasks": 75,

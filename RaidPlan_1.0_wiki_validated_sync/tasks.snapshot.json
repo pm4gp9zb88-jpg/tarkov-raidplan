@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T22:28:11.835Z",
+  "generatedAt": "2026-12-16T01:06:38.848Z",
   "mode": "regular",
   "sources": [
     "json.tarkov.dev",
@@ -4327,7 +4327,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 369368
+      "wikiRevision": 370650
     },
     {
       "id": "673f4e956f1b89c7bc0f56ef",
@@ -12413,7 +12413,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368063
+      "wikiRevision": 370661
     },
     {
       "id": "60e71d23c1bfa3050473b8e6",
@@ -13408,7 +13408,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368082
+      "wikiRevision": 370669
     },
     {
       "id": "675c1570526ff496850895d9",
@@ -15648,7 +15648,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368064
+      "wikiRevision": 370662
     },
     {
       "id": "60e71d6d7fcf9c556f325055",
@@ -15742,7 +15742,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368066
+      "wikiRevision": 370646
     },
     {
       "id": "6573382e557ff128bf3da536",
@@ -15842,7 +15842,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368065
+      "wikiRevision": 370663
     },
     {
       "id": "5a27bb1e86f7741f27621b7e",
@@ -16515,7 +16515,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367448
+      "wikiRevision": 370667
     },
     {
       "id": "5a03296886f774569778596a",
@@ -22895,7 +22895,7 @@
       "mapBoundMaps": [],
       "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368178
+      "wikiRevision": 370716
     },
     {
       "id": "675c085d59b0575973005f52",
@@ -24198,7 +24198,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368165
+      "wikiRevision": 370681
     },
     {
       "id": "6761f28a022f60bb320f3e95",
@@ -25868,7 +25868,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368263
+      "wikiRevision": 370675
     },
     {
       "id": "66058ccde8e4f17985230807",
@@ -27891,7 +27891,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367409
+      "wikiRevision": 370634
     },
     {
       "id": "639135cd8ba6894d155e77cb",
@@ -28558,11 +28558,11 @@
       ],
       "type": "Place",
       "objectives": [
-        "Mark any ATM on Klimov Street with an MS2000 Marker on Streets of Tarkov"
+        "Mark any ATM inside Unity Credit Bank on Klimov Street with an MS2000 Marker on Streets of Tarkov"
       ],
       "objectiveDetails": [
         {
-          "text": "Mark any ATM on Klimov Street with an MS2000 Marker on Streets of Tarkov",
+          "text": "Mark any ATM inside Unity Credit Bank on Klimov Street with an MS2000 Marker on Streets of Tarkov",
           "category": "Place",
           "maps": [
             "Streets of Tarkov"
@@ -28578,7 +28578,7 @@
           "qty": 1,
           "slot": null,
           "itemId": "",
-          "sourceObjective": "Mark any ATM on Klimov Street with an MS2000 Marker on Streets of Tarkov"
+          "sourceObjective": "Mark any ATM inside Unity Credit Bank on Klimov Street with an MS2000 Marker on Streets of Tarkov"
         }
       ],
       "restrictions": [],
@@ -28593,7 +28593,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367751
+      "wikiRevision": 370673
     },
     {
       "id": "5edabd13218d181e29451442",
@@ -29369,12 +29369,12 @@
       ],
       "type": "Locate / Find / Hand over",
       "objectives": [
-        "Locate and obtain the secret ingredient at the TerraGroup office on Streets of Tarkov",
-        "Hand over the chemical additive"
+        "Locate and obtain the red vial at the TerraGroup office on Streets of Tarkov",
+        "Hand over the found item"
       ],
       "objectiveDetails": [
         {
-          "text": "Locate and obtain the secret ingredient at the TerraGroup office on Streets of Tarkov",
+          "text": "Locate and obtain the red vial at the TerraGroup office on Streets of Tarkov",
           "category": "Locate",
           "maps": [
             "Streets of Tarkov"
@@ -29383,7 +29383,7 @@
           "raidRequired": true
         },
         {
-          "text": "Hand over the chemical additive",
+          "text": "Hand over the found item",
           "category": "Find / Hand over",
           "maps": [],
           "raidClass": "NON_RAID",
@@ -29403,7 +29403,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367412
+      "wikiRevision": 370655
     },
     {
       "id": "669fa39c64ea11e84c0642a6",
@@ -29460,7 +29460,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367423
+      "wikiRevision": 370665
     },
     {
       "id": "665eec1f5e47a79f8605565a",
@@ -30642,11 +30642,11 @@
       ],
       "type": "Kill",
       "objectives": [
-        "Eliminate any 40 targets from less than 60 meters away while wearing a gas mask or respirator on The Lab"
+        "Eliminate any 40 targets from less than 60 meters away while wearing a gas mask or respirator in The Lab"
       ],
       "objectiveDetails": [
         {
-          "text": "Eliminate any 40 targets from less than 60 meters away while wearing a gas mask or respirator on The Lab",
+          "text": "Eliminate any 40 targets from less than 60 meters away while wearing a gas mask or respirator in The Lab",
           "category": "Kill",
           "maps": [
             "The Lab"
@@ -30662,7 +30662,7 @@
           "qty": 1,
           "slot": "facecover",
           "itemId": "",
-          "sourceObjective": "Eliminate any 40 targets from less than 60 meters away while wearing a gas mask or respirator on The Lab"
+          "sourceObjective": "Eliminate any 40 targets from less than 60 meters away while wearing a gas mask or respirator in The Lab"
         },
         {
           "kind": "gear",
@@ -30670,7 +30670,7 @@
           "qty": 1,
           "slot": "facecover",
           "itemId": "59e7715586f7742ee5789605",
-          "sourceObjective": "Eliminate any 40 targets from less than 60 meters away while wearing a gas mask or respirator on The Lab"
+          "sourceObjective": "Eliminate any 40 targets from less than 60 meters away while wearing a gas mask or respirator in The Lab"
         },
         {
           "kind": "gear",
@@ -30678,7 +30678,7 @@
           "qty": 1,
           "slot": "facecover",
           "itemId": "5b432c305acfc40019478128",
-          "sourceObjective": "Eliminate any 40 targets from less than 60 meters away while wearing a gas mask or respirator on The Lab"
+          "sourceObjective": "Eliminate any 40 targets from less than 60 meters away while wearing a gas mask or respirator in The Lab"
         },
         {
           "kind": "gear",
@@ -30686,7 +30686,7 @@
           "qty": 1,
           "slot": "facecover",
           "itemId": "60363c0c92ec1c31037959f5",
-          "sourceObjective": "Eliminate any 40 targets from less than 60 meters away while wearing a gas mask or respirator on The Lab"
+          "sourceObjective": "Eliminate any 40 targets from less than 60 meters away while wearing a gas mask or respirator in The Lab"
         },
         {
           "kind": "gear",
@@ -30694,7 +30694,7 @@
           "qty": 1,
           "slot": "facecover",
           "itemId": "689b404db49f27df1c0873f6",
-          "sourceObjective": "Eliminate any 40 targets from less than 60 meters away while wearing a gas mask or respirator on The Lab"
+          "sourceObjective": "Eliminate any 40 targets from less than 60 meters away while wearing a gas mask or respirator in The Lab"
         },
         {
           "kind": "gear",
@@ -30702,7 +30702,7 @@
           "qty": 1,
           "slot": "facecover",
           "itemId": "689b880fff8b4adc420f5b56",
-          "sourceObjective": "Eliminate any 40 targets from less than 60 meters away while wearing a gas mask or respirator on The Lab"
+          "sourceObjective": "Eliminate any 40 targets from less than 60 meters away while wearing a gas mask or respirator in The Lab"
         }
       ],
       "restrictions": [],
@@ -30717,7 +30717,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367701
+      "wikiRevision": 370728
     },
     {
       "id": "60896e28e4a85c72ef3fa301",
