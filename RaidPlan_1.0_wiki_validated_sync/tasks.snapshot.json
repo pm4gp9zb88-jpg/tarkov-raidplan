@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T11:15:34.133Z",
+  "generatedAt": "2026-12-19T10:44:02.542Z",
   "mode": "regular",
   "sources": [
     "json.tarkov.dev",
@@ -21632,7 +21632,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 365918
+      "wikiRevision": 371101
     },
     {
       "id": "59c50c8886f7745fed3193bf",
@@ -31092,7 +31092,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 365506
+      "wikiRevision": 371110
     },
     {
       "id": "5a68665c86f774255929b4c7",
@@ -31161,12 +31161,13 @@
       "name": "Health Care Privacy - Part 5",
       "trader": "Therapist",
       "maps": [
-        "Factory"
+        "Factory",
+        "Night Factory"
       ],
       "type": "Locate",
       "objectives": [
         "Locate the drop spot on night-time Factory",
-        "Obtain 3 packs of Gunpowder \"Kite\" and stash them in the designated spot"
+        "Stash any 3 Gunpowder in the designated spot"
       ],
       "objectiveDetails": [
         {
@@ -31179,10 +31180,13 @@
           "raidRequired": true
         },
         {
-          "text": "Obtain 3 packs of Gunpowder \"Kite\" and stash them in the designated spot",
+          "text": "Stash any 3 Gunpowder in the designated spot",
           "category": "Other",
-          "maps": [],
-          "raidClass": "ANY_RAID",
+          "maps": [
+            "Night Factory",
+            "Factory"
+          ],
+          "raidClass": "MAP_BOUND",
           "raidRequired": true
         }
       ],
@@ -31202,11 +31206,12 @@
       "raidRelevant": true,
       "raidClass": "MAP_BOUND",
       "mapBoundMaps": [
-        "Factory"
+        "Factory",
+        "Night Factory"
       ],
-      "hasAnyRaidObjectives": true,
+      "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 365509
+      "wikiRevision": 371115
     },
     {
       "id": "669fa3a3ad7f1eac2607ed48",
