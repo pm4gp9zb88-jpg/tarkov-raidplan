@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T10:46:56.118Z",
+  "generatedAt": "2026-12-21T12:55:20.153Z",
   "mode": "regular",
   "sources": [
     "json.tarkov.dev",
@@ -26902,14 +26902,14 @@
       ],
       "type": "Locate / Find / Hand over",
       "objectives": [
-        "Locate and obtain any information about the Deputy Chief's past life on Customs",
-        "Hand over the information to Skier",
+        "Locate and obtain any information about the deputy chief's past life on Customs",
+        "Hand over the information",
         "Locate and obtain any item that could help with the investigation",
-        "Hand over the items to Skier"
+        "Hand over the item"
       ],
       "objectiveDetails": [
         {
-          "text": "Locate and obtain any information about the Deputy Chief's past life on Customs",
+          "text": "Locate and obtain any information about the deputy chief's past life on Customs",
           "category": "Locate",
           "maps": [
             "Customs"
@@ -26918,7 +26918,7 @@
           "raidRequired": true
         },
         {
-          "text": "Hand over the information to Skier",
+          "text": "Hand over the information",
           "category": "Find / Hand over",
           "maps": [],
           "raidClass": "NON_RAID",
@@ -26932,7 +26932,7 @@
           "raidRequired": true
         },
         {
-          "text": "Hand over the items to Skier",
+          "text": "Hand over the item",
           "category": "Find / Hand over",
           "maps": [],
           "raidClass": "NON_RAID",
@@ -26952,7 +26952,7 @@
       ],
       "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368191
+      "wikiRevision": 371270
     },
     {
       "id": "597a0b2986f77426d66c0633",
