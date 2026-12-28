@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T11:45:25.496Z",
+  "generatedAt": "2026-12-28T14:10:51.493Z",
   "mode": "regular",
   "sources": [
     "json.tarkov.dev",
@@ -8815,7 +8815,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368288
+      "wikiRevision": 372824
     },
     {
       "id": "60c0c018f7afb4354815096a",
@@ -15248,7 +15248,7 @@
       "mapBoundMaps": [],
       "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368138
+      "wikiRevision": 372810
     },
     {
       "id": "67a09636b8725511260bc421",
@@ -16994,14 +16994,14 @@
       ],
       "type": "Kill",
       "objectives": [
-        "Eliminate 12 Scavs while using UNTAR helmet and armor , and 5.56x45 UN weapons on Woods or Reserve",
-        "Eliminate 12 Scavs while using UNTAR helmet and armor , and 5.56x45 UN weapons on Customs or Lighthouse",
-        "Eliminate 12 Scavs while using UNTAR helmet and armor , and 5.56x45 UN weapons on Shoreline or Streets of Tarkov",
-        "Eliminate 12 Scavs while using UNTAR helmet and armor , and 5.56x45 UN weapons on Ground Zero or Interchange"
+        "Eliminate 12 Scavs while using UNTAR helmet and armor, and 5.56x45 UN weapons on Woods or Reserve",
+        "Eliminate 12 Scavs while using UNTAR helmet and armor, and 5.56x45 UN weapons on Customs or Lighthouse",
+        "Eliminate 12 Scavs while using UNTAR helmet and armor, and 5.56x45 UN weapons on Shoreline or Streets of Tarkov",
+        "Eliminate 12 Scavs while using UNTAR helmet and armor, and 5.56x45 UN weapons on Ground Zero or Interchange"
       ],
       "objectiveDetails": [
         {
-          "text": "Eliminate 12 Scavs while using UNTAR helmet and armor , and 5.56x45 UN weapons on Woods or Reserve",
+          "text": "Eliminate 12 Scavs while using UNTAR helmet and armor, and 5.56x45 UN weapons on Woods or Reserve",
           "category": "Kill",
           "maps": [
             "Reserve",
@@ -17011,7 +17011,7 @@
           "raidRequired": true
         },
         {
-          "text": "Eliminate 12 Scavs while using UNTAR helmet and armor , and 5.56x45 UN weapons on Customs or Lighthouse",
+          "text": "Eliminate 12 Scavs while using UNTAR helmet and armor, and 5.56x45 UN weapons on Customs or Lighthouse",
           "category": "Kill",
           "maps": [
             "Customs",
@@ -17021,7 +17021,7 @@
           "raidRequired": true
         },
         {
-          "text": "Eliminate 12 Scavs while using UNTAR helmet and armor , and 5.56x45 UN weapons on Shoreline or Streets of Tarkov",
+          "text": "Eliminate 12 Scavs while using UNTAR helmet and armor, and 5.56x45 UN weapons on Shoreline or Streets of Tarkov",
           "category": "Kill",
           "maps": [
             "Streets of Tarkov",
@@ -17031,7 +17031,7 @@
           "raidRequired": true
         },
         {
-          "text": "Eliminate 12 Scavs while using UNTAR helmet and armor , and 5.56x45 UN weapons on Ground Zero or Interchange",
+          "text": "Eliminate 12 Scavs while using UNTAR helmet and armor, and 5.56x45 UN weapons on Ground Zero or Interchange",
           "category": "Kill",
           "maps": [
             "Ground Zero",
@@ -17048,7 +17048,7 @@
           "qty": 1,
           "slot": "weapon",
           "itemId": "",
-          "sourceObjective": "Eliminate 12 Scavs while using UNTAR helmet and armor , and 5.56x45 UN weapons on Woods or Reserve"
+          "sourceObjective": "Eliminate 12 Scavs while using UNTAR helmet and armor, and 5.56x45 UN weapons on Woods or Reserve"
         },
         {
           "kind": "gear",
@@ -17056,7 +17056,7 @@
           "qty": 1,
           "slot": "headwear",
           "itemId": "5aa7d03ae5b5b00016327db5",
-          "sourceObjective": "Eliminate 12 Scavs while using UNTAR helmet and armor , and 5.56x45 UN weapons on Woods or Reserve"
+          "sourceObjective": "Eliminate 12 Scavs while using UNTAR helmet and armor, and 5.56x45 UN weapons on Woods or Reserve"
         },
         {
           "kind": "gear",
@@ -17064,7 +17064,7 @@
           "qty": 1,
           "slot": "armor",
           "itemId": "5ab8e4ed86f7742d8e50c7fa",
-          "sourceObjective": "Eliminate 12 Scavs while using UNTAR helmet and armor , and 5.56x45 UN weapons on Woods or Reserve"
+          "sourceObjective": "Eliminate 12 Scavs while using UNTAR helmet and armor, and 5.56x45 UN weapons on Woods or Reserve"
         }
       ],
       "restrictions": [],
@@ -17086,7 +17086,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 372513
+      "wikiRevision": 373387
     },
     {
       "id": "6179b4d1bca27a099552e04e",
@@ -17470,7 +17470,7 @@
       "mapBoundMaps": [],
       "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367465
+      "wikiRevision": 372821
     },
     {
       "id": "5a27b7d686f77460d847e6a6",
@@ -26891,7 +26891,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 366068
+      "wikiRevision": 373523
     },
     {
       "id": "5979f9ba86f7740f6c3fe9f2",
