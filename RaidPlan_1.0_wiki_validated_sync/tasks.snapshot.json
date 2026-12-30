@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T13:29:05.962Z",
+  "generatedAt": "2026-12-30T12:47:07.882Z",
   "mode": "regular",
   "sources": [
     "json.tarkov.dev",
@@ -9,7 +9,7 @@
   "excludedNonRaidCount": 75,
   "qa": {
     "status": "pass",
-    "checkCount": 3607,
+    "checkCount": 3606,
     "criticalCount": 0,
     "warningCount": 0
   },
@@ -398,19 +398,6 @@
       "name": "Easy Money - Part 1 [PVP ZONE]",
       "raidRelevant": true,
       "taskRequirements": []
-    },
-    "675c15fbf7da9792a4059871": {
-      "name": "Provide Viewership",
-      "raidRelevant": true,
-      "taskRequirements": [
-        {
-          "taskId": "66058cb5ae4719735349b9e8",
-          "statuses": [
-            "active",
-            "complete"
-          ]
-        }
-      ]
     },
     "66058cb7c7f3584787181476": {
       "name": "Balancing - Part 1 [PVP ZONE]",
@@ -3855,6 +3842,11 @@
     },
     "675c1570526ff496850895d9": {
       "name": "Passion for Ergonomics",
+      "raidRelevant": true,
+      "taskRequirements": []
+    },
+    "675c15fbf7da9792a4059871": {
+      "name": "Provide Viewership",
       "raidRelevant": true,
       "taskRequirements": []
     },
@@ -26400,17 +26392,9 @@
       "requirements": [],
       "restrictions": [],
       "fir": [],
-      "minLevel": 10,
+      "minLevel": 0,
       "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Provide_Viewership",
-      "taskRequirements": [
-        {
-          "taskId": "66058cb5ae4719735349b9e8",
-          "statuses": [
-            "active",
-            "complete"
-          ]
-        }
-      ],
+      "taskRequirements": [],
       "raidRelevant": true,
       "raidClass": "MAP_BOUND",
       "mapBoundMaps": [
@@ -28195,7 +28179,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367406
+      "wikiRevision": 374210
     },
     {
       "id": "666314bc1d3ec95634095e77",
@@ -29460,7 +29444,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 370665
+      "wikiRevision": 374217
     },
     {
       "id": "665eec1f5e47a79f8605565a",

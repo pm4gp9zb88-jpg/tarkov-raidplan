@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T13:29:05.962Z",
+  "generatedAt": "2026-12-30T12:47:07.882Z",
   "summary": {
     "tasks": 431,
     "tasksWithCorrections": 0,
@@ -11,13 +11,13 @@
     "mapBoundTasks": 347,
     "anyRaidTasks": 84,
     "qaStatus": "pass",
-    "qaChecks": 3607,
+    "qaChecks": 3606,
     "qaCritical": 0,
     "qaWarnings": 0
   },
   "qa": {
     "status": "pass",
-    "checkCount": 3607,
+    "checkCount": 3606,
     "criticalCount": 0,
     "warningCount": 0,
     "issues": []
