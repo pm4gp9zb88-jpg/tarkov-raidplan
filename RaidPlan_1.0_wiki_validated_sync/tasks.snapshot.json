@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T12:47:07.882Z",
+  "generatedAt": "2026-12-31T13:02:08.292Z",
   "mode": "regular",
   "sources": [
     "json.tarkov.dev",
@@ -5402,7 +5402,7 @@
       "mapBoundMaps": [],
       "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 366060
+      "wikiRevision": 374701
     },
     {
       "id": "6663148ca9290f9e0806cca1",
@@ -5442,7 +5442,7 @@
       "mapBoundMaps": [],
       "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 366061
+      "wikiRevision": 374702
     },
     {
       "id": "66d9cbb67b491f9d5304f6e6",
@@ -5857,7 +5857,7 @@
       "mapBoundMaps": [],
       "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 366460
+      "wikiRevision": 374703
     },
     {
       "id": "6663149196a9349baa021baa",
@@ -5913,7 +5913,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 366063
+      "wikiRevision": 374704
     },
     {
       "id": "66631493312343839d032d22",
@@ -5989,7 +5989,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 366064
+      "wikiRevision": 374705
     },
     {
       "id": "69ce1cfb298a6529b30d712b",
@@ -15879,7 +15879,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367456
+      "wikiRevision": 374740
     },
     {
       "id": "5a27bb5986f7741dfb660900",
@@ -15970,7 +15970,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367455
+      "wikiRevision": 374716
     },
     {
       "id": "67a09724972c11a3f5077324",
@@ -16032,7 +16032,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367839
+      "wikiRevision": 374741
     },
     {
       "id": "6179b5eabca27a099552e052",
@@ -16126,7 +16126,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367844
+      "wikiRevision": 374742
     },
     {
       "id": "5a27b80086f774429a5d7e20",
@@ -16209,7 +16209,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367446
+      "wikiRevision": 374727
     },
     {
       "id": "6a764462e432ba0a190a7fe9",
@@ -16282,7 +16282,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 366647
+      "wikiRevision": 374715
     },
     {
       "id": "5a27b75b86f7742e97191958",
@@ -16339,7 +16339,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367443
+      "wikiRevision": 374728
     },
     {
       "id": "61958c366726521dd96828ec",
@@ -16398,7 +16398,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367711
+      "wikiRevision": 374743
     },
     {
       "id": "6a5c1578f2689567c30eb0f3",
@@ -16435,7 +16435,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367842
+      "wikiRevision": 374718
     },
     {
       "id": "5a27b87686f77460de0252a8",
@@ -16507,7 +16507,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 370667
+      "wikiRevision": 374729
     },
     {
       "id": "5a03296886f774569778596a",
@@ -16562,7 +16562,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367734
+      "wikiRevision": 374730
     },
     {
       "id": "5c0bd01e86f7747cdd799e56",
@@ -16611,7 +16611,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367472
+      "wikiRevision": 374750
     },
     {
       "id": "5a0449d586f77474e66227b7",
@@ -16656,7 +16656,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367454
+      "wikiRevision": 374719
     },
     {
       "id": "5b4794cb86f774598100d5d4",
@@ -16711,7 +16711,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367733
+      "wikiRevision": 374720
     },
     {
       "id": "66aa58245ab22944110db6e9",
@@ -16782,7 +16782,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367837
+      "wikiRevision": 374721
     },
     {
       "id": "669fa38fad7f1eac2607ed46",
@@ -16834,7 +16834,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367725
+      "wikiRevision": 374722
     },
     {
       "id": "5a03153686f77442d90e2171",
@@ -16871,7 +16871,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367451
+      "wikiRevision": 374731
     },
     {
       "id": "6179aff8f57fb279792c60a1",
@@ -16916,7 +16916,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367706
+      "wikiRevision": 374744
     },
     {
       "id": "69ce1f84ebbdbf36a200627c",
@@ -16968,7 +16968,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367841
+      "wikiRevision": 374710
     },
     {
       "id": "5c0d4c12d09282029f539173",
@@ -17078,7 +17078,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 373387
+      "wikiRevision": 374751
     },
     {
       "id": "6179b4d1bca27a099552e04e",
@@ -17134,7 +17134,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 371636
+      "wikiRevision": 374745
     },
     {
       "id": "6086c852c945025d41566124",
@@ -17250,7 +17250,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367467
+      "wikiRevision": 374746
     },
     {
       "id": "639135f286e646067c176a87",
@@ -17316,7 +17316,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367476
+      "wikiRevision": 374732
     },
     {
       "id": "639282134ed9512be67647ed",
@@ -17462,7 +17462,7 @@
       "mapBoundMaps": [],
       "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 372821
+      "wikiRevision": 374752
     },
     {
       "id": "5a27b7d686f77460d847e6a6",
@@ -17528,7 +17528,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367445
+      "wikiRevision": 374733
     },
     {
       "id": "6a5ccda873f06065630d61b0",
@@ -17582,7 +17582,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367843
+      "wikiRevision": 374734
     },
     {
       "id": "675c1d6d59b0575973008fc7",
@@ -17632,7 +17632,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367838
+      "wikiRevision": 374723
     },
     {
       "id": "5a03173786f77451cb427172",
@@ -17800,7 +17800,7 @@
       "mapBoundMaps": [],
       "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 365832
+      "wikiRevision": 374753
     },
     {
       "id": "5edac63b930f5454f51e128b",
@@ -17858,7 +17858,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367726
+      "wikiRevision": 374754
     },
     {
       "id": "60e71c9ad54b755a3b53eb66",
@@ -17945,7 +17945,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367729
+      "wikiRevision": 374735
     },
     {
       "id": "5c0d4e61d09282029f53920e",
@@ -18053,7 +18053,7 @@
       ],
       "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368374
+      "wikiRevision": 374755
     },
     {
       "id": "5a27b7a786f774579c3eb376",
@@ -18099,7 +18099,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367444
+      "wikiRevision": 374724
     },
     {
       "id": "5a27bb3d86f77411ea361a21",
@@ -18164,7 +18164,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368190
+      "wikiRevision": 374747
     },
     {
       "id": "60e71ccb5688f6424c7bfec4",
@@ -18213,7 +18213,7 @@
       "mapBoundMaps": [],
       "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367475
+      "wikiRevision": 374756
     },
     {
       "id": "5a27ba1c86f77461ea5a3c56",
@@ -18281,7 +18281,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368883
+      "wikiRevision": 374736
     },
     {
       "id": "5a27bb8386f7741c770d2d0a",
@@ -18318,7 +18318,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368391
+      "wikiRevision": 374737
     },
     {
       "id": "5a27bbf886f774333a418eeb",
@@ -18381,7 +18381,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367459
+      "wikiRevision": 374738
     },
     {
       "id": "5a27bc1586f7741f6d40fa2f",
@@ -18444,7 +18444,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 372357
+      "wikiRevision": 374748
     },
     {
       "id": "5a27bc3686f7741c73584026",
@@ -18496,7 +18496,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367461
+      "wikiRevision": 374749
     },
     {
       "id": "5a27bc6986f7741c7358402b",
@@ -18595,7 +18595,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367463
+      "wikiRevision": 374757
     },
     {
       "id": "69e5583240c3e6c8ba0edbd5",
@@ -18669,7 +18669,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367840
+      "wikiRevision": 374709
     },
     {
       "id": "63a9b229813bba58a50c9ee5",
@@ -18724,7 +18724,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367723
+      "wikiRevision": 374758
     },
     {
       "id": "639135534b15ca31f76bc317",
@@ -18769,7 +18769,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367724
+      "wikiRevision": 374739
     },
     {
       "id": "5eda19f0edce541157209cee",
@@ -26728,7 +26728,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 366655
+      "wikiRevision": 374773
     },
     {
       "id": "64f5e20652fc01298e2c61e3",
@@ -26773,7 +26773,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367411
+      "wikiRevision": 374794
     },
     {
       "id": "5c0bbaa886f7746941031d82",
@@ -26838,7 +26838,7 @@
       ],
       "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 366147
+      "wikiRevision": 374771
     },
     {
       "id": "657315e270bb0b8dba00cc48",
@@ -26875,7 +26875,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 373523
+      "wikiRevision": 374796
     },
     {
       "id": "5979f9ba86f7740f6c3fe9f2",
@@ -26936,7 +26936,7 @@
       ],
       "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 371270
+      "wikiRevision": 374801
     },
     {
       "id": "597a0b2986f77426d66c0633",
@@ -27006,7 +27006,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 366075
+      "wikiRevision": 374800
     },
     {
       "id": "597a0e5786f77426d66c0636",
@@ -27059,7 +27059,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368333
+      "wikiRevision": 374784
     },
     {
       "id": "597a0f5686f774273b74f676",
@@ -27219,7 +27219,7 @@
       ],
       "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 369371
+      "wikiRevision": 374764
     },
     {
       "id": "5b4795fb86f7745876267770",
@@ -27268,7 +27268,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368431
+      "wikiRevision": 374788
     },
     {
       "id": "60896888e4a85c72ef3fa300",
@@ -27313,7 +27313,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367414
+      "wikiRevision": 374778
     },
     {
       "id": "6764174c86addd02bc033d68",
@@ -27497,7 +27497,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367410
+      "wikiRevision": 374791
     },
     {
       "id": "66058cb22cee99303f1ba067",
@@ -27571,7 +27571,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367424
+      "wikiRevision": 374793
     },
     {
       "id": "5c0bdb5286f774166e38eed4",
@@ -27644,7 +27644,7 @@
       "mapBoundMaps": [],
       "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 366078
+      "wikiRevision": 374787
     },
     {
       "id": "5c0d0f1886f77457b8210226",
@@ -27691,7 +27691,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368093
+      "wikiRevision": 374775
     },
     {
       "id": "5979eee086f774311955e614",
@@ -27746,7 +27746,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367731
+      "wikiRevision": 374802
     },
     {
       "id": "674602307e3818d5bb069489",
@@ -27820,7 +27820,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368379
+      "wikiRevision": 374845
     },
     {
       "id": "639135c3744e452011470807",
@@ -27875,7 +27875,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 370634
+      "wikiRevision": 374790
     },
     {
       "id": "639135cd8ba6894d155e77cb",
@@ -28042,7 +28042,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367732
+      "wikiRevision": 374799
     },
     {
       "id": "671a49f77d49aea42c029b5f",
@@ -28139,7 +28139,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368558
+      "wikiRevision": 374765
     },
     {
       "id": "6193850f60b34236ee0483de",
@@ -28179,7 +28179,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 374210
+      "wikiRevision": 374779
     },
     {
       "id": "666314bc1d3ec95634095e77",
@@ -28286,7 +28286,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367407
+      "wikiRevision": 374780
     },
     {
       "id": "60e71c11d54b755a3b53eb65",
@@ -28335,7 +28335,7 @@
       "mapBoundMaps": [],
       "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 366150
+      "wikiRevision": 374772
     },
     {
       "id": "658027799634223183395339",
@@ -28375,7 +28375,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367718
+      "wikiRevision": 374797
     },
     {
       "id": "5979f8bb86f7743ec214c7a6",
@@ -28418,7 +28418,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 366071
+      "wikiRevision": 374804
     },
     {
       "id": "675c3582f6ddc329a90f9c6d",
@@ -28463,7 +28463,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 369771
+      "wikiRevision": 374798
     },
     {
       "id": "666314c3acf8442f8b0531a3",
@@ -28577,7 +28577,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 370673
+      "wikiRevision": 374783
     },
     {
       "id": "5edabd13218d181e29451442",
@@ -28643,7 +28643,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 366148
+      "wikiRevision": 374776
     },
     {
       "id": "674600a366e6a521aa05eb66",
@@ -28791,7 +28791,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 366149
+      "wikiRevision": 374777
     },
     {
       "id": "6a763f35ce9a947b4d0918b6",
@@ -28858,7 +28858,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 366644
+      "wikiRevision": 374774
     },
     {
       "id": "666314bf1cd52e3d040a2e78",
@@ -29020,7 +29020,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 366145
+      "wikiRevision": 374789
     },
     {
       "id": "5c0bc91486f7746ab41857a2",
@@ -29083,7 +29083,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367702
+      "wikiRevision": 374770
     },
     {
       "id": "6a7aef2360157cb5e3029a5f",
@@ -29138,7 +29138,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367738
+      "wikiRevision": 374782
     },
     {
       "id": "596b455186f77457cb50eccb",
@@ -29175,7 +29175,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 366070
+      "wikiRevision": 374805
     },
     {
       "id": "5b478ff486f7744d184ecbbf",
@@ -29252,7 +29252,7 @@
       ],
       "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 366080
+      "wikiRevision": 374786
     },
     {
       "id": "596b43fb86f77457ca186186",
@@ -29297,7 +29297,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 366069
+      "wikiRevision": 374806
     },
     {
       "id": "6745fae369a58fceba10343d",
@@ -29387,7 +29387,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 370655
+      "wikiRevision": 374795
     },
     {
       "id": "669fa39c64ea11e84c0642a6",
@@ -29444,7 +29444,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 374217
+      "wikiRevision": 374792
     },
     {
       "id": "665eec1f5e47a79f8605565a",
@@ -29623,7 +29623,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368494
+      "wikiRevision": 374781
     },
     {
       "id": "5b478eca86f7744642012254",
@@ -29700,7 +29700,7 @@
       ],
       "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 366079
+      "wikiRevision": 374785
     },
     {
       "id": "5979ed3886f77431307dc512",
@@ -29741,7 +29741,7 @@
       "mapBoundMaps": [],
       "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 366072
+      "wikiRevision": 374803
     },
     {
       "id": "5edac34d0bb72a50635c2bfa",
