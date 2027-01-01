@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:02:08.292Z",
+  "generatedAt": "2027-01-01T13:37:05.303Z",
   "mode": "regular",
   "sources": [
     "json.tarkov.dev",
@@ -13492,7 +13492,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368040
+      "wikiRevision": 374977
     },
     {
       "id": "5c0be13186f7746f016734aa",
@@ -15677,7 +15677,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368059
+      "wikiRevision": 374986
     },
     {
       "id": "64ee9df4496db64f9b7a4432",
@@ -16089,7 +16089,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367473
+      "wikiRevision": 374951
     },
     {
       "id": "6a5cd2178fd7c2b201032f3f",
@@ -16562,7 +16562,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 374730
+      "wikiRevision": 375067
     },
     {
       "id": "5c0bd01e86f7747cdd799e56",
@@ -17373,7 +17373,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367477
+      "wikiRevision": 374948
     },
     {
       "id": "5edac020218d181e29451446",
@@ -17858,7 +17858,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 374754
+      "wikiRevision": 375113
     },
     {
       "id": "60e71c9ad54b755a3b53eb66",
@@ -17954,10 +17954,10 @@
       "maps": [
         "Woods",
         "Interchange",
-        "Factory",
-        "Customs",
         "Shoreline",
         "Reserve",
+        "Factory",
+        "Customs",
         "The Lab",
         "Lighthouse",
         "Ground Zero",
@@ -17965,16 +17965,16 @@
       ],
       "type": "Survive / Kill",
       "objectives": [
-        "Survive and extract from Woods or Interchange with the \"Survived\" exit status",
-        "Survive and extract from Factory or Customs with the \"Survived\" exit status",
-        "Survive and extract from Shoreline or Reserve with the \"Survived\" exit status",
-        "Survive and extract from The Lab or Lighthouse with the \"Survived\" exit status",
-        "Survive and extract from Ground Zero or Streets of Tarkov with the \"Survived\" exit status",
-        "Eliminate any 15 targets"
+        "Survive and extract from Woods or Interchange with the \"Survived\" exit status (Without dying)",
+        "Survive and extract from Shoreline or Reserve with the \"Survived\" exit status (Without dying)",
+        "Survive and extract from Factory or Customs with the \"Survived\" exit status (Without dying)",
+        "Survive and extract from The Lab or Lighthouse with the \"Survived\" exit status (Without dying)",
+        "Survive and extract from Ground Zero or Streets of Tarkov with the \"Survived\" exit status (Without dying)",
+        "Eliminate any 15 targets (Without dying)"
       ],
       "objectiveDetails": [
         {
-          "text": "Survive and extract from Woods or Interchange with the \"Survived\" exit status",
+          "text": "Survive and extract from Woods or Interchange with the \"Survived\" exit status (Without dying)",
           "category": "Survive",
           "maps": [
             "Woods",
@@ -17984,17 +17984,7 @@
           "raidRequired": true
         },
         {
-          "text": "Survive and extract from Factory or Customs with the \"Survived\" exit status",
-          "category": "Survive",
-          "maps": [
-            "Factory",
-            "Customs"
-          ],
-          "raidClass": "MAP_BOUND",
-          "raidRequired": true
-        },
-        {
-          "text": "Survive and extract from Shoreline or Reserve with the \"Survived\" exit status",
+          "text": "Survive and extract from Shoreline or Reserve with the \"Survived\" exit status (Without dying)",
           "category": "Survive",
           "maps": [
             "Shoreline",
@@ -18004,7 +17994,17 @@
           "raidRequired": true
         },
         {
-          "text": "Survive and extract from The Lab or Lighthouse with the \"Survived\" exit status",
+          "text": "Survive and extract from Factory or Customs with the \"Survived\" exit status (Without dying)",
+          "category": "Survive",
+          "maps": [
+            "Factory",
+            "Customs"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        },
+        {
+          "text": "Survive and extract from The Lab or Lighthouse with the \"Survived\" exit status (Without dying)",
           "category": "Survive",
           "maps": [
             "The Lab",
@@ -18014,7 +18014,7 @@
           "raidRequired": true
         },
         {
-          "text": "Survive and extract from Ground Zero or Streets of Tarkov with the \"Survived\" exit status",
+          "text": "Survive and extract from Ground Zero or Streets of Tarkov with the \"Survived\" exit status (Without dying)",
           "category": "Survive",
           "maps": [
             "Ground Zero",
@@ -18024,7 +18024,7 @@
           "raidRequired": true
         },
         {
-          "text": "Eliminate any 15 targets",
+          "text": "Eliminate any 15 targets (Without dying)",
           "category": "Kill",
           "maps": [],
           "raidClass": "ANY_RAID",
@@ -18042,10 +18042,10 @@
       "mapBoundMaps": [
         "Woods",
         "Interchange",
-        "Factory",
-        "Customs",
         "Shoreline",
         "Reserve",
+        "Factory",
+        "Customs",
         "The Lab",
         "Lighthouse",
         "Ground Zero",
@@ -18053,7 +18053,7 @@
       ],
       "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 374755
+      "wikiRevision": 375287
     },
     {
       "id": "5a27b7a786f774579c3eb376",
@@ -19827,7 +19827,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 365469
+      "wikiRevision": 375131
     },
     {
       "id": "64f5aac4b63b74469b6c14c2",
@@ -27820,7 +27820,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 374845
+      "wikiRevision": 374933
     },
     {
       "id": "639135c3744e452011470807",
@@ -29623,7 +29623,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 374781
+      "wikiRevision": 375071
     },
     {
       "id": "5b478eca86f7744642012254",
@@ -31542,7 +31542,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 365685
+      "wikiRevision": 375440
     },
     {
       "id": "64f731ab83cfca080a361e42",
