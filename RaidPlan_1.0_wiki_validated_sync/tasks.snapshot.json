@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2027-01-01T13:37:05.303Z",
+  "generatedAt": "2027-01-02T12:09:31.820Z",
   "mode": "regular",
   "sources": [
     "json.tarkov.dev",
     "escapefromtarkov.fandom.com"
   ],
-  "taskCount": 431,
-  "excludedNonRaidCount": 75,
+  "taskCount": 448,
+  "excludedNonRaidCount": 79,
   "qa": {
     "status": "pass",
-    "checkCount": 3606,
+    "checkCount": 3754,
     "criticalCount": 0,
     "warningCount": 0
   },
@@ -132,6 +132,30 @@
         }
       ]
     },
+    "6a76466e752258ce02073d07": {
+      "name": "Cut Down to the Root",
+      "raidRelevant": true,
+      "taskRequirements": [
+        {
+          "taskId": "6a763f35ce9a947b4d0918b6",
+          "statuses": [
+            "complete"
+          ]
+        }
+      ]
+    },
+    "6a885ad91006f9d30a0ed61b": {
+      "name": "Preserve a Valuable Piece",
+      "raidRelevant": true,
+      "taskRequirements": [
+        {
+          "taskId": "6a76466e752258ce02073d07",
+          "statuses": [
+            "active"
+          ]
+        }
+      ]
+    },
     "596a204686f774576d4c95de": {
       "name": "Sanitary Standards - Part 2",
       "raidRelevant": true,
@@ -183,8 +207,7 @@
         {
           "taskId": "597a0b2986f77426d66c0633",
           "statuses": [
-            "complete",
-            "active"
+            "complete"
           ]
         }
       ]
@@ -769,6 +792,18 @@
         }
       ]
     },
+    "666314b2a9290f9e0806cca3": {
+      "name": "Hell on Earth - Part 2",
+      "raidRelevant": true,
+      "taskRequirements": [
+        {
+          "taskId": "666314b0acf8442f8b0531a1",
+          "statuses": [
+            "complete"
+          ]
+        }
+      ]
+    },
     "666314b696a9349baa021bac": {
       "name": "Quality Standard",
       "raidRelevant": true,
@@ -1209,6 +1244,11 @@
         }
       ]
     },
+    "6aad73ddedf6e9696e0f60d4": {
+      "name": "New Beginning",
+      "raidRelevant": true,
+      "taskRequirements": []
+    },
     "59c50c8886f7745fed3193bf": {
       "name": "The Punisher - Part 3",
       "raidRelevant": true,
@@ -1235,19 +1275,6 @@
       "name": "Easy Job",
       "raidRelevant": true,
       "taskRequirements": []
-    },
-    "666314b2a9290f9e0806cca3": {
-      "name": "Hell on Earth - Part 2",
-      "raidRelevant": true,
-      "taskRequirements": [
-        {
-          "taskId": "666314b0acf8442f8b0531a1",
-          "statuses": [
-            "complete",
-            "active"
-          ]
-        }
-      ]
     },
     "5ede567cfa6dc072ce15d6e3": {
       "name": "The Bunker - Part 2",
@@ -1497,9 +1524,139 @@
       "raidRelevant": true,
       "taskRequirements": []
     },
+    "6a880acc9216d0f5aa078305": {
+      "name": "To the Light - Trust but Verify",
+      "raidRelevant": true,
+      "taskRequirements": []
+    },
+    "625d700cc48e6c62a440fab5": {
+      "name": "To the Light - Getting Acquainted",
+      "raidRelevant": true,
+      "taskRequirements": [
+        {
+          "taskId": "6a88255e8636c03a2d09ba37",
+          "statuses": [
+            "complete"
+          ]
+        }
+      ]
+    },
+    "6a880f5d9438980c42076efe": {
+      "name": "To the Light - False Call",
+      "raidRelevant": true,
+      "taskRequirements": [
+        {
+          "taskId": "6a880acc9216d0f5aa078305",
+          "statuses": [
+            "complete"
+          ]
+        }
+      ]
+    },
+    "6a88255e8636c03a2d09ba37": {
+      "name": "To the Light - The Other Side",
+      "raidRelevant": true,
+      "taskRequirements": [
+        {
+          "taskId": "6a8852bc184783d23e047902",
+          "statuses": [
+            "complete"
+          ]
+        }
+      ]
+    },
+    "6a881bcf20dba6e9d70597a3": {
+      "name": "To the Light - Bite the Dust",
+      "raidRelevant": false,
+      "taskRequirements": [
+        {
+          "taskId": "6a8819620d25ca7b2908e14d",
+          "statuses": [
+            "active"
+          ]
+        }
+      ]
+    },
+    "6a8819620d25ca7b2908e14d": {
+      "name": "To the Light - Dangerous Ambitions",
+      "raidRelevant": false,
+      "taskRequirements": [
+        {
+          "taskId": "6a884d69d35a46046d0e808a",
+          "statuses": [
+            "complete"
+          ]
+        }
+      ]
+    },
+    "6a88270efbd24b6243010e6d": {
+      "name": "To the Light - Someone Called?",
+      "raidRelevant": true,
+      "taskRequirements": [
+        {
+          "taskId": "6a880f5d9438980c42076efe",
+          "statuses": [
+            "complete"
+          ]
+        }
+      ]
+    },
+    "6a884d69d35a46046d0e808a": {
+      "name": "To the Light - Fallen Bird",
+      "raidRelevant": true,
+      "taskRequirements": [
+        {
+          "taskId": "6a8814d20d25ca7b2908e13e",
+          "statuses": [
+            "complete"
+          ]
+        }
+      ]
+    },
+    "6a8820cb1f2b560baf0408a1": {
+      "name": "To the Light - A Time to Throw Stones",
+      "raidRelevant": true,
+      "taskRequirements": [
+        {
+          "taskId": "6a8819620d25ca7b2908e14d",
+          "statuses": [
+            "complete"
+          ]
+        }
+      ]
+    },
+    "6a8852bc184783d23e047902": {
+      "name": "To the Light - A Time to Gather Stones",
+      "raidRelevant": false,
+      "taskRequirements": [
+        {
+          "taskId": "6a8820cb1f2b560baf0408a1",
+          "statuses": [
+            "complete"
+          ]
+        }
+      ]
+    },
+    "6a8814d20d25ca7b2908e13e": {
+      "name": "To the Light - Clip Their Wings",
+      "raidRelevant": true,
+      "taskRequirements": [
+        {
+          "taskId": "6a88270efbd24b6243010e6d",
+          "statuses": [
+            "complete"
+          ]
+        }
+      ]
+    },
     "5ae3280386f7742a41359364": {
       "name": "Gunsmith - AS VAL",
       "raidRelevant": false,
+      "taskRequirements": []
+    },
+    "6aad73e67a336545ed0657f3": {
+      "name": "New Beginning",
+      "raidRelevant": true,
       "taskRequirements": []
     },
     "6761ff17cdc36bd66102e9d0": {
@@ -2162,11 +2319,6 @@
     },
     "60e71b62a0beca400d69efc4": {
       "name": "Escort",
-      "raidRelevant": true,
-      "taskRequirements": []
-    },
-    "67af4c1d8c9482eca103e477": {
-      "name": "Consolation Prize",
       "raidRelevant": true,
       "taskRequirements": []
     },
@@ -3945,6 +4097,11 @@
         }
       ]
     },
+    "67af4c1d8c9482eca103e477": {
+      "name": "Consolation Prize",
+      "raidRelevant": true,
+      "taskRequirements": []
+    },
     "6a5ccda873f06065630d61b0": {
       "name": "Secret Message",
       "raidRelevant": true,
@@ -4051,9 +4208,33 @@
       "raidRelevant": true,
       "taskRequirements": []
     },
-    "61e6e60c5ca3b3783662be27": {
-      "name": "Compensation for Damage - Wergild",
-      "raidRelevant": false,
+    "62614836f7308432be1d44cc": {
+      "name": "Make Amends - Sweep Up",
+      "raidRelevant": true,
+      "taskRequirements": [
+        {
+          "taskId": "626148334149f1149b5b12ca",
+          "statuses": [
+            "complete"
+          ]
+        }
+      ]
+    },
+    "6391d912f8e5dd32bf4e3ab2": {
+      "name": "Make Amends",
+      "raidRelevant": true,
+      "taskRequirements": [
+        {
+          "taskId": "62614836f7308432be1d44cc",
+          "statuses": [
+            "complete"
+          ]
+        }
+      ]
+    },
+    "626148334149f1149b5b12ca": {
+      "name": "Make Amends - Security",
+      "raidRelevant": true,
       "taskRequirements": []
     },
     "69ce213a298a6529b30d7134": {
@@ -4062,6 +4243,18 @@
       "taskRequirements": [
         {
           "taskId": "69ce204c8702b378f9091e4b",
+          "statuses": [
+            "complete"
+          ]
+        }
+      ]
+    },
+    "69e5583240c3e6c8ba0edbd5": {
+      "name": "Wiring the Vessel",
+      "raidRelevant": true,
+      "taskRequirements": [
+        {
+          "taskId": "69ce1f84ebbdbf36a200627c",
           "statuses": [
             "complete"
           ]
@@ -4080,12 +4273,41 @@
         }
       ]
     },
-    "69e5583240c3e6c8ba0edbd5": {
-      "name": "Wiring the Vessel",
+    "61e6e60c5ca3b3783662be27": {
+      "name": "Compensation for Damage - Wergild",
+      "raidRelevant": false,
+      "taskRequirements": []
+    },
+    "6261483ac48e6c62a440fab7": {
+      "name": "Make Amends - Software",
+      "raidRelevant": false,
+      "taskRequirements": [
+        {
+          "taskId": "6391d912f8e5dd32bf4e3ab2",
+          "statuses": [
+            "complete"
+          ]
+        }
+      ]
+    },
+    "6261483dc4874104f230c0cd": {
+      "name": "Make Amends - Quarantine",
       "raidRelevant": true,
       "taskRequirements": [
         {
-          "taskId": "69ce1f84ebbdbf36a200627c",
+          "taskId": "6261483ac48e6c62a440fab7",
+          "statuses": [
+            "complete"
+          ]
+        }
+      ]
+    },
+    "6391d9144b15ca31f76bc323": {
+      "name": "Make Amends",
+      "raidRelevant": true,
+      "taskRequirements": [
+        {
+          "taskId": "6261483dc4874104f230c0cd",
           "statuses": [
             "complete"
           ]
@@ -6400,6 +6622,50 @@
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
       "wikiRevision": 368295
+    },
+    {
+      "id": "6a76466e752258ce02073d07",
+      "name": "Cut Down to the Root",
+      "trader": "Jaeger",
+      "maps": [
+        "Lighthouse"
+      ],
+      "type": "Kill",
+      "objectives": [
+        "Eliminate 15 Rogues on Lighthouse"
+      ],
+      "objectiveDetails": [
+        {
+          "text": "Eliminate 15 Rogues on Lighthouse",
+          "category": "Kill",
+          "maps": [
+            "Lighthouse"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        }
+      ],
+      "requirements": [],
+      "restrictions": [],
+      "fir": [],
+      "minLevel": 7,
+      "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Cut_Down_to_the_Root",
+      "taskRequirements": [
+        {
+          "taskId": "6a763f35ce9a947b4d0918b6",
+          "statuses": [
+            "complete"
+          ]
+        }
+      ],
+      "raidRelevant": true,
+      "raidClass": "MAP_BOUND",
+      "mapBoundMaps": [
+        "Lighthouse"
+      ],
+      "hasAnyRaidObjectives": false,
+      "source": "json.tarkov.dev + Tarkov Wiki",
+      "wikiRevision": 366659
     },
     {
       "id": "669fa3a08b4a64b332041ff7",
@@ -11301,9 +11567,7 @@
       "name": "Make an Impression",
       "trader": "Lightkeeper",
       "maps": [
-        "Streets of Tarkov",
-        "Woods",
-        "Reserve"
+        "Streets of Tarkov"
       ],
       "type": "Kill",
       "objectives": [
@@ -11322,9 +11586,7 @@
           "text": "Eliminate 10 Sniper Scavs from over 200 meters away",
           "category": "Kill",
           "maps": [
-            "Streets of Tarkov",
-            "Woods",
-            "Reserve"
+            "Streets of Tarkov"
           ],
           "raidClass": "MAP_BOUND",
           "raidRequired": true
@@ -11346,9 +11608,7 @@
       "raidRelevant": true,
       "raidClass": "MAP_BOUND",
       "mapBoundMaps": [
-        "Streets of Tarkov",
-        "Woods",
-        "Reserve"
+        "Streets of Tarkov"
       ],
       "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
@@ -11550,6 +11810,50 @@
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
       "wikiRevision": 369347
+    },
+    {
+      "id": "6a885ad91006f9d30a0ed61b",
+      "name": "Preserve a Valuable Piece",
+      "trader": "Lightkeeper",
+      "maps": [
+        "Lighthouse"
+      ],
+      "type": "Kill",
+      "objectives": [
+        "Eliminate 7 PMC operatives on Lighthouse"
+      ],
+      "objectiveDetails": [
+        {
+          "text": "Eliminate 7 PMC operatives on Lighthouse",
+          "category": "Kill",
+          "maps": [
+            "Lighthouse"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        }
+      ],
+      "requirements": [],
+      "restrictions": [],
+      "fir": [],
+      "minLevel": 7,
+      "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Preserve_a_Valuable_Piece",
+      "taskRequirements": [
+        {
+          "taskId": "6a76466e752258ce02073d07",
+          "statuses": [
+            "active"
+          ]
+        }
+      ],
+      "raidRelevant": true,
+      "raidClass": "MAP_BOUND",
+      "mapBoundMaps": [
+        "Lighthouse"
+      ],
+      "hasAnyRaidObjectives": false,
+      "source": "json.tarkov.dev + Tarkov Wiki",
+      "wikiRevision": 366660
     },
     {
       "id": "63966ff54c3ef01b6f3ffad8",
@@ -12035,11 +12339,9 @@
         {
           "text": "Launch a yellow flare near the armored convoy",
           "category": "Other",
-          "maps": [
-            "Streets of Tarkov"
-          ],
-          "raidClass": "MAP_BOUND",
-          "raidRequired": true
+          "maps": [],
+          "raidClass": "NON_RAID",
+          "raidRequired": false
         }
       ],
       "requirements": [
@@ -12887,7 +13189,7 @@
       "mapBoundMaps": [],
       "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 368079
+      "wikiRevision": 375453
     },
     {
       "id": "67a096577e86e067eb045733",
@@ -13257,6 +13559,301 @@
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
       "wikiRevision": 367996
+    },
+    {
+      "id": "6391d912f8e5dd32bf4e3ab2",
+      "name": "Make Amends",
+      "trader": "Mechanic",
+      "maps": [
+        "Lighthouse"
+      ],
+      "type": "Find / Hand over",
+      "objectives": [
+        "Obtain the V3 Flash drive on Lighthouse",
+        "Reflash the Radio transmitter",
+        "Hand over the flash drive to Mechanic",
+        "Visit the Lighthouse building"
+      ],
+      "objectiveDetails": [
+        {
+          "text": "Obtain the V3 Flash drive on Lighthouse",
+          "category": "Other",
+          "maps": [
+            "Lighthouse"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        },
+        {
+          "text": "Reflash the Radio transmitter",
+          "category": "Other",
+          "maps": [],
+          "raidClass": "NON_RAID",
+          "raidRequired": false
+        },
+        {
+          "text": "Hand over the flash drive to Mechanic",
+          "category": "Find / Hand over",
+          "maps": [],
+          "raidClass": "NON_RAID",
+          "raidRequired": false
+        },
+        {
+          "text": "Visit the Lighthouse building",
+          "category": "Other",
+          "maps": [
+            "Lighthouse"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        }
+      ],
+      "requirements": [],
+      "restrictions": [],
+      "fir": [],
+      "minLevel": 0,
+      "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Make_Amends",
+      "taskRequirements": [
+        {
+          "taskId": "62614836f7308432be1d44cc",
+          "statuses": [
+            "complete"
+          ]
+        }
+      ],
+      "raidRelevant": true,
+      "raidClass": "MAP_BOUND",
+      "mapBoundMaps": [
+        "Lighthouse"
+      ],
+      "hasAnyRaidObjectives": false,
+      "source": "json.tarkov.dev + Tarkov Wiki",
+      "wikiRevision": 368072
+    },
+    {
+      "id": "6391d9144b15ca31f76bc323",
+      "name": "Make Amends",
+      "trader": "Mechanic",
+      "maps": [
+        "Lighthouse"
+      ],
+      "type": "Find / Hand over",
+      "objectives": [
+        "Obtain the V3 Flash drive on Lighthouse",
+        "Reflash the Radio transmitter",
+        "Hand over the flash drive to Mechanic",
+        "Visit the Lighthouse building"
+      ],
+      "objectiveDetails": [
+        {
+          "text": "Obtain the V3 Flash drive on Lighthouse",
+          "category": "Other",
+          "maps": [
+            "Lighthouse"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        },
+        {
+          "text": "Reflash the Radio transmitter",
+          "category": "Other",
+          "maps": [],
+          "raidClass": "NON_RAID",
+          "raidRequired": false
+        },
+        {
+          "text": "Hand over the flash drive to Mechanic",
+          "category": "Find / Hand over",
+          "maps": [],
+          "raidClass": "NON_RAID",
+          "raidRequired": false
+        },
+        {
+          "text": "Visit the Lighthouse building",
+          "category": "Other",
+          "maps": [
+            "Lighthouse"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        }
+      ],
+      "requirements": [],
+      "restrictions": [],
+      "fir": [],
+      "minLevel": 0,
+      "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Make_Amends",
+      "taskRequirements": [
+        {
+          "taskId": "6261483dc4874104f230c0cd",
+          "statuses": [
+            "complete"
+          ]
+        }
+      ],
+      "raidRelevant": true,
+      "raidClass": "MAP_BOUND",
+      "mapBoundMaps": [
+        "Lighthouse"
+      ],
+      "hasAnyRaidObjectives": false,
+      "source": "json.tarkov.dev + Tarkov Wiki",
+      "wikiRevision": 368072
+    },
+    {
+      "id": "6261483dc4874104f230c0cd",
+      "name": "Make Amends - Quarantine",
+      "trader": "Mechanic",
+      "maps": [
+        "The Lab"
+      ],
+      "type": "Place",
+      "objectives": [
+        "Place a WI-FI Camera inside the quarantine zone in The Lab"
+      ],
+      "objectiveDetails": [
+        {
+          "text": "Place a WI-FI Camera inside the quarantine zone in The Lab",
+          "category": "Place",
+          "maps": [
+            "The Lab"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        }
+      ],
+      "requirements": [],
+      "restrictions": [],
+      "fir": [],
+      "minLevel": 0,
+      "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Make_Amends_-_Quarantine",
+      "taskRequirements": [
+        {
+          "taskId": "6261483ac48e6c62a440fab7",
+          "statuses": [
+            "complete"
+          ]
+        }
+      ],
+      "raidRelevant": true,
+      "raidClass": "MAP_BOUND",
+      "mapBoundMaps": [
+        "The Lab"
+      ],
+      "hasAnyRaidObjectives": false,
+      "source": "json.tarkov.dev + Tarkov Wiki",
+      "wikiRevision": 368089
+    },
+    {
+      "id": "626148334149f1149b5b12ca",
+      "name": "Make Amends - Security",
+      "trader": "Mechanic",
+      "maps": [
+        "Lighthouse"
+      ],
+      "type": "Place",
+      "objectives": [
+        "Place a WI-FI Camera at the yellow bus on the southern bridge approaching the water treatment plant on Lighthouse",
+        "Place a WI-FI Camera at the yellow bulldozer in the south-eastern part of the water treatment plant on Lighthouse",
+        "Place a WI-FI Camera at the police truck in the western part of the water treatment plant on Lighthouse",
+        "Place a WI-FI Camera at the army truck near the industrial zone in the northern part of the water treatment plant on Lighthouse"
+      ],
+      "objectiveDetails": [
+        {
+          "text": "Place a WI-FI Camera at the yellow bus on the southern bridge approaching the water treatment plant on Lighthouse",
+          "category": "Place",
+          "maps": [
+            "Lighthouse"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        },
+        {
+          "text": "Place a WI-FI Camera at the yellow bulldozer in the south-eastern part of the water treatment plant on Lighthouse",
+          "category": "Place",
+          "maps": [
+            "Lighthouse"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        },
+        {
+          "text": "Place a WI-FI Camera at the police truck in the western part of the water treatment plant on Lighthouse",
+          "category": "Place",
+          "maps": [
+            "Lighthouse"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        },
+        {
+          "text": "Place a WI-FI Camera at the army truck near the industrial zone in the northern part of the water treatment plant on Lighthouse",
+          "category": "Place",
+          "maps": [
+            "Lighthouse"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        }
+      ],
+      "requirements": [],
+      "restrictions": [],
+      "fir": [],
+      "minLevel": 0,
+      "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Make_Amends_-_Security",
+      "taskRequirements": [],
+      "raidRelevant": true,
+      "raidClass": "MAP_BOUND",
+      "mapBoundMaps": [
+        "Lighthouse"
+      ],
+      "hasAnyRaidObjectives": false,
+      "source": "json.tarkov.dev + Tarkov Wiki",
+      "wikiRevision": 368394
+    },
+    {
+      "id": "62614836f7308432be1d44cc",
+      "name": "Make Amends - Sweep Up",
+      "trader": "Mechanic",
+      "maps": [
+        "Reserve"
+      ],
+      "type": "Kill",
+      "objectives": [
+        "Eliminate 25 Raiders on Reserve"
+      ],
+      "objectiveDetails": [
+        {
+          "text": "Eliminate 25 Raiders on Reserve",
+          "category": "Kill",
+          "maps": [
+            "Reserve"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        }
+      ],
+      "requirements": [],
+      "restrictions": [],
+      "fir": [],
+      "minLevel": 0,
+      "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Make_Amends_-_Sweep_Up",
+      "taskRequirements": [
+        {
+          "taskId": "626148334149f1149b5b12ca",
+          "statuses": [
+            "complete"
+          ]
+        }
+      ],
+      "raidRelevant": true,
+      "raidClass": "MAP_BOUND",
+      "mapBoundMaps": [
+        "Reserve"
+      ],
+      "hasAnyRaidObjectives": false,
+      "source": "json.tarkov.dev + Tarkov Wiki",
+      "wikiRevision": 368087
     },
     {
       "id": "67a0964e972c11a3f507731b",
@@ -15780,6 +16377,496 @@
       "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
       "wikiRevision": 368068
+    },
+    {
+      "id": "6a8820cb1f2b560baf0408a1",
+      "name": "To the Light - A Time to Throw Stones",
+      "trader": "Mechanic",
+      "maps": [
+        "The Lab"
+      ],
+      "type": "Kill",
+      "objectives": [
+        "Eliminate 2 PMC operatives within one raid in The Lab"
+      ],
+      "objectiveDetails": [
+        {
+          "text": "Eliminate 2 PMC operatives within one raid in The Lab",
+          "category": "Kill",
+          "maps": [
+            "The Lab"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        }
+      ],
+      "requirements": [],
+      "restrictions": [],
+      "fir": [],
+      "minLevel": 27,
+      "wikiLink": "https://escapefromtarkov.fandom.com/wiki/To_the_Light_-_A_Time_to_Throw_Stones",
+      "taskRequirements": [
+        {
+          "taskId": "6a8819620d25ca7b2908e14d",
+          "statuses": [
+            "complete"
+          ]
+        }
+      ],
+      "raidRelevant": true,
+      "raidClass": "MAP_BOUND",
+      "mapBoundMaps": [
+        "The Lab"
+      ],
+      "hasAnyRaidObjectives": false,
+      "source": "json.tarkov.dev + Tarkov Wiki",
+      "wikiRevision": 369449
+    },
+    {
+      "id": "6a8814d20d25ca7b2908e13e",
+      "name": "To the Light - Clip Their Wings",
+      "trader": "Mechanic",
+      "maps": [
+        "Woods",
+        "Customs",
+        "Shoreline"
+      ],
+      "type": "Place",
+      "objectives": [
+        "Plant a Signal jammer at the weather station on the mountain on Woods (In one raid)",
+        "Plant a Signal jammer at the sawmill guardhouse on Woods (In one raid)",
+        "Use the transit from Woods to Customs (In one raid)",
+        "Plant a Signal jammer on the second floor of the roadside construction site on Customs (In one raid)",
+        "Use the transit from Customs to Shoreline (In one raid)",
+        "Plant a Signal jammer at the second floor archives in the Health Resort admin building on Shoreline (In one raid)"
+      ],
+      "objectiveDetails": [
+        {
+          "text": "Plant a Signal jammer at the weather station on the mountain on Woods (In one raid)",
+          "category": "Place",
+          "maps": [
+            "Woods"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        },
+        {
+          "text": "Plant a Signal jammer at the sawmill guardhouse on Woods (In one raid)",
+          "category": "Place",
+          "maps": [
+            "Woods"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        },
+        {
+          "text": "Use the transit from Woods to Customs (In one raid)",
+          "category": "Other",
+          "maps": [
+            "Customs",
+            "Woods"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        },
+        {
+          "text": "Plant a Signal jammer on the second floor of the roadside construction site on Customs (In one raid)",
+          "category": "Place",
+          "maps": [
+            "Customs"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        },
+        {
+          "text": "Use the transit from Customs to Shoreline (In one raid)",
+          "category": "Other",
+          "maps": [
+            "Customs",
+            "Shoreline"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        },
+        {
+          "text": "Plant a Signal jammer at the second floor archives in the Health Resort admin building on Shoreline (In one raid)",
+          "category": "Place",
+          "maps": [
+            "Shoreline"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        }
+      ],
+      "requirements": [],
+      "restrictions": [],
+      "fir": [],
+      "minLevel": 27,
+      "wikiLink": "https://escapefromtarkov.fandom.com/wiki/To_the_Light_-_Clip_Their_Wings",
+      "taskRequirements": [
+        {
+          "taskId": "6a88270efbd24b6243010e6d",
+          "statuses": [
+            "complete"
+          ]
+        }
+      ],
+      "raidRelevant": true,
+      "raidClass": "MAP_BOUND",
+      "mapBoundMaps": [
+        "Woods",
+        "Customs",
+        "Shoreline"
+      ],
+      "hasAnyRaidObjectives": false,
+      "source": "json.tarkov.dev + Tarkov Wiki",
+      "wikiRevision": 370347
+    },
+    {
+      "id": "6a884d69d35a46046d0e808a",
+      "name": "To the Light - Fallen Bird",
+      "trader": "Mechanic",
+      "maps": [
+        "Any"
+      ],
+      "type": "Other",
+      "objectives": [
+        "Return to the Hideout"
+      ],
+      "objectiveDetails": [
+        {
+          "text": "Return to the Hideout",
+          "category": "Other",
+          "maps": [],
+          "raidClass": "ANY_RAID",
+          "raidRequired": true
+        }
+      ],
+      "requirements": [],
+      "restrictions": [],
+      "fir": [],
+      "minLevel": 27,
+      "wikiLink": "https://escapefromtarkov.fandom.com/wiki/To_the_Light_-_Fallen_Bird",
+      "taskRequirements": [
+        {
+          "taskId": "6a8814d20d25ca7b2908e13e",
+          "statuses": [
+            "complete"
+          ]
+        }
+      ],
+      "raidRelevant": true,
+      "raidClass": "ANY_RAID",
+      "mapBoundMaps": [],
+      "hasAnyRaidObjectives": true,
+      "source": "json.tarkov.dev + Tarkov Wiki",
+      "wikiRevision": 369455
+    },
+    {
+      "id": "6a880f5d9438980c42076efe",
+      "name": "To the Light - False Call",
+      "trader": "Mechanic",
+      "maps": [
+        "Customs",
+        "Shoreline"
+      ],
+      "type": "Kill",
+      "objectives": [
+        "Eliminate 5 Scavs during 21:00-06:00 on Customs (In one raid)",
+        "Eliminate 1 PMC operative during 21:00-06:00 on Customs (In one raid)",
+        "Hide a Wi-Fi camera at the AC unit at the convenience store near the bridge on Customs (In one raid)",
+        "Launch a yellow signal flare at the Shoreline transit on Customs (In one raid)"
+      ],
+      "objectiveDetails": [
+        {
+          "text": "Eliminate 5 Scavs during 21:00-06:00 on Customs (In one raid)",
+          "category": "Kill",
+          "maps": [
+            "Customs"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        },
+        {
+          "text": "Eliminate 1 PMC operative during 21:00-06:00 on Customs (In one raid)",
+          "category": "Kill",
+          "maps": [
+            "Customs"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        },
+        {
+          "text": "Hide a Wi-Fi camera at the AC unit at the convenience store near the bridge on Customs (In one raid)",
+          "category": "Other",
+          "maps": [
+            "Customs"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        },
+        {
+          "text": "Launch a yellow signal flare at the Shoreline transit on Customs (In one raid)",
+          "category": "Other",
+          "maps": [
+            "Customs",
+            "Shoreline"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        }
+      ],
+      "requirements": [],
+      "restrictions": [],
+      "fir": [],
+      "minLevel": 27,
+      "wikiLink": "https://escapefromtarkov.fandom.com/wiki/To_the_Light_-_False_Call",
+      "taskRequirements": [
+        {
+          "taskId": "6a880acc9216d0f5aa078305",
+          "statuses": [
+            "complete"
+          ]
+        }
+      ],
+      "raidRelevant": true,
+      "raidClass": "MAP_BOUND",
+      "mapBoundMaps": [
+        "Customs",
+        "Shoreline"
+      ],
+      "hasAnyRaidObjectives": false,
+      "source": "json.tarkov.dev + Tarkov Wiki",
+      "wikiRevision": 368561
+    },
+    {
+      "id": "625d700cc48e6c62a440fab5",
+      "name": "To the Light - Getting Acquainted",
+      "trader": "Mechanic",
+      "maps": [
+        "Lighthouse"
+      ],
+      "type": "Find / Hand over",
+      "objectives": [
+        "Obtain the V3 Flash drive on Lighthouse",
+        "Reflash the Radio transmitter using the V3 Flash drive",
+        "Hand over the flash drive",
+        "Visit the Lighthouse building"
+      ],
+      "objectiveDetails": [
+        {
+          "text": "Obtain the V3 Flash drive on Lighthouse",
+          "category": "Other",
+          "maps": [
+            "Lighthouse"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        },
+        {
+          "text": "Reflash the Radio transmitter using the V3 Flash drive",
+          "category": "Other",
+          "maps": [],
+          "raidClass": "NON_RAID",
+          "raidRequired": false
+        },
+        {
+          "text": "Hand over the flash drive",
+          "category": "Find / Hand over",
+          "maps": [],
+          "raidClass": "NON_RAID",
+          "raidRequired": false
+        },
+        {
+          "text": "Visit the Lighthouse building",
+          "category": "Other",
+          "maps": [
+            "Lighthouse"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        }
+      ],
+      "requirements": [],
+      "restrictions": [],
+      "fir": [],
+      "minLevel": 27,
+      "wikiLink": "https://escapefromtarkov.fandom.com/wiki/To_the_Light_-_Getting_Acquainted",
+      "taskRequirements": [
+        {
+          "taskId": "6a88255e8636c03a2d09ba37",
+          "statuses": [
+            "complete"
+          ]
+        }
+      ],
+      "raidRelevant": true,
+      "raidClass": "MAP_BOUND",
+      "mapBoundMaps": [
+        "Lighthouse"
+      ],
+      "hasAnyRaidObjectives": false,
+      "source": "json.tarkov.dev + Tarkov Wiki",
+      "wikiRevision": 368569
+    },
+    {
+      "id": "6a88270efbd24b6243010e6d",
+      "name": "To the Light - Someone Called?",
+      "trader": "Mechanic",
+      "maps": [
+        "Customs"
+      ],
+      "type": "Other",
+      "objectives": [
+        "Return to the Hideout"
+      ],
+      "objectiveDetails": [
+        {
+          "text": "Return to the Hideout",
+          "category": "Other",
+          "maps": [
+            "Customs"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        }
+      ],
+      "requirements": [],
+      "restrictions": [],
+      "fir": [],
+      "minLevel": 27,
+      "wikiLink": "https://escapefromtarkov.fandom.com/wiki/To_the_Light_-_Someone_Called%3F",
+      "taskRequirements": [
+        {
+          "taskId": "6a880f5d9438980c42076efe",
+          "statuses": [
+            "complete"
+          ]
+        }
+      ],
+      "raidRelevant": true,
+      "raidClass": "MAP_BOUND",
+      "mapBoundMaps": [
+        "Customs"
+      ],
+      "hasAnyRaidObjectives": false,
+      "source": "json.tarkov.dev + Tarkov Wiki",
+      "wikiRevision": 369454
+    },
+    {
+      "id": "6a88255e8636c03a2d09ba37",
+      "name": "To the Light - The Other Side",
+      "trader": "Mechanic",
+      "maps": [
+        "Reserve",
+        "Streets of Tarkov",
+        "Customs"
+      ],
+      "type": "Other",
+      "objectives": [
+        "Stash the TerraGroup \"Blue Folders\" materials in any marked room on Reserve",
+        "Stash the TerraGroup \"Blue Folders\" materials in any marked room on Streets of Tarkov",
+        "Stash the TerraGroup \"Blue Folders\" materials in any marked room on Customs"
+      ],
+      "objectiveDetails": [
+        {
+          "text": "Stash the TerraGroup \"Blue Folders\" materials in any marked room on Reserve",
+          "category": "Other",
+          "maps": [
+            "Reserve"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        },
+        {
+          "text": "Stash the TerraGroup \"Blue Folders\" materials in any marked room on Streets of Tarkov",
+          "category": "Other",
+          "maps": [
+            "Streets of Tarkov"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        },
+        {
+          "text": "Stash the TerraGroup \"Blue Folders\" materials in any marked room on Customs",
+          "category": "Other",
+          "maps": [
+            "Customs"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        }
+      ],
+      "requirements": [],
+      "restrictions": [],
+      "fir": [],
+      "minLevel": 27,
+      "wikiLink": "https://escapefromtarkov.fandom.com/wiki/To_the_Light_-_The_Other_Side",
+      "taskRequirements": [
+        {
+          "taskId": "6a8852bc184783d23e047902",
+          "statuses": [
+            "complete"
+          ]
+        }
+      ],
+      "raidRelevant": true,
+      "raidClass": "MAP_BOUND",
+      "mapBoundMaps": [
+        "Reserve",
+        "Streets of Tarkov",
+        "Customs"
+      ],
+      "hasAnyRaidObjectives": false,
+      "source": "json.tarkov.dev + Tarkov Wiki",
+      "wikiRevision": 369167
+    },
+    {
+      "id": "6a880acc9216d0f5aa078305",
+      "name": "To the Light - Trust but Verify",
+      "trader": "Mechanic",
+      "maps": [
+        "The Lab"
+      ],
+      "type": "Survive",
+      "objectives": [
+        "Stash the Hard drive with false data in the server room near the weapon testing area in The Lab (In one raid)",
+        "Extract from The Lab through the Ventilation Shaft (In one raid)"
+      ],
+      "objectiveDetails": [
+        {
+          "text": "Stash the Hard drive with false data in the server room near the weapon testing area in The Lab (In one raid)",
+          "category": "Other",
+          "maps": [
+            "The Lab"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        },
+        {
+          "text": "Extract from The Lab through the Ventilation Shaft (In one raid)",
+          "category": "Survive",
+          "maps": [
+            "The Lab"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        }
+      ],
+      "requirements": [],
+      "restrictions": [],
+      "fir": [],
+      "minLevel": 27,
+      "wikiLink": "https://escapefromtarkov.fandom.com/wiki/To_the_Light_-_Trust_but_Verify",
+      "taskRequirements": [],
+      "raidRelevant": true,
+      "raidClass": "MAP_BOUND",
+      "mapBoundMaps": [
+        "The Lab"
+      ],
+      "hasAnyRaidObjectives": false,
+      "source": "json.tarkov.dev + Tarkov Wiki",
+      "wikiRevision": 368560
     },
     {
       "id": "639136fa9444fb141f4e6eee",
@@ -19268,7 +20355,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 367700
+      "wikiRevision": 375482
     },
     {
       "id": "60896b7bfa70fc097863b8f5",
@@ -19499,7 +20586,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 365393
+      "wikiRevision": 375446
     },
     {
       "id": "60e71b62a0beca400d69efc4",
@@ -19827,7 +20914,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 375131
+      "wikiRevision": 375511
     },
     {
       "id": "64f5aac4b63b74469b6c14c2",
@@ -20070,14 +21157,13 @@
       ],
       "restrictions": [],
       "fir": [],
-      "minLevel": 21,
+      "minLevel": 12,
       "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Hell_on_Earth_-_Part_2",
       "taskRequirements": [
         {
           "taskId": "666314b0acf8442f8b0531a1",
           "statuses": [
-            "complete",
-            "active"
+            "complete"
           ]
         }
       ],
@@ -20284,7 +21370,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 365571
+      "wikiRevision": 375654
     },
     {
       "id": "639136f086e646067c176a8b",
@@ -20329,7 +21415,8 @@
       "trader": "Prapor",
       "maps": [
         "Ground Zero",
-        "Ground Zero 21+"
+        "Ground Zero 21+",
+        "Lighthouse"
       ],
       "type": "Locate / Find / Hand over",
       "objectives": [
@@ -20352,7 +21439,8 @@
           "category": "Locate",
           "maps": [
             "Ground Zero",
-            "Ground Zero 21+"
+            "Ground Zero 21+",
+            "Lighthouse"
           ],
           "raidClass": "MAP_BOUND",
           "raidRequired": true
@@ -20375,7 +21463,8 @@
       "raidClass": "MAP_BOUND",
       "mapBoundMaps": [
         "Ground Zero",
-        "Ground Zero 21+"
+        "Ground Zero 21+",
+        "Lighthouse"
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
@@ -20507,7 +21596,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 365670
+      "wikiRevision": 375486
     },
     {
       "id": "6179b5b06e9dd54ac275e409",
@@ -20693,7 +21782,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 365710
+      "wikiRevision": 375658
     },
     {
       "id": "6573397ef3f8344c4575cd87",
@@ -22091,7 +23180,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 365938
+      "wikiRevision": 375641
     },
     {
       "id": "675c1ff1a757ddd00404f0aa",
@@ -22131,7 +23220,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 366007
+      "wikiRevision": 375491
     },
     {
       "id": "666314bd920800278d0f6748",
@@ -23482,7 +24571,11 @@
       "name": "Drip-Out - Part 2",
       "trader": "Ragman",
       "maps": [
-        "Icebreaker"
+        "Icebreaker",
+        "Lighthouse",
+        "Shoreline",
+        "Woods",
+        "Customs"
       ],
       "type": "Kill / Find / Hand over",
       "objectives": [
@@ -23494,7 +24587,11 @@
           "text": "Eliminate 100 Rogues",
           "category": "Kill",
           "maps": [
-            "Icebreaker"
+            "Icebreaker",
+            "Lighthouse",
+            "Shoreline",
+            "Woods",
+            "Customs"
           ],
           "raidClass": "MAP_BOUND",
           "raidRequired": true
@@ -23516,7 +24613,11 @@
       "raidRelevant": true,
       "raidClass": "MAP_BOUND",
       "mapBoundMaps": [
-        "Icebreaker"
+        "Icebreaker",
+        "Lighthouse",
+        "Shoreline",
+        "Woods",
+        "Customs"
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
@@ -24193,6 +25294,83 @@
       "wikiRevision": 370681
     },
     {
+      "id": "6aad73ddedf6e9696e0f60d4",
+      "name": "New Beginning",
+      "trader": "Ragman",
+      "maps": [
+        "The Lab"
+      ],
+      "type": "Kill / Survive / Find / Hand over",
+      "objectives": [
+        "Eliminate 50 Scavs",
+        "Survive and extract from The Lab",
+        "Hand over any PMC figurine",
+        "Hand over any Scav figurine",
+        "Hand over any Boss figurine",
+        "Hand over any Trader figurine"
+      ],
+      "objectiveDetails": [
+        {
+          "text": "Eliminate 50 Scavs",
+          "category": "Kill",
+          "maps": [],
+          "raidClass": "ANY_RAID",
+          "raidRequired": true
+        },
+        {
+          "text": "Survive and extract from The Lab",
+          "category": "Survive",
+          "maps": [
+            "The Lab"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        },
+        {
+          "text": "Hand over any PMC figurine",
+          "category": "Find / Hand over",
+          "maps": [],
+          "raidClass": "NON_RAID",
+          "raidRequired": false
+        },
+        {
+          "text": "Hand over any Scav figurine",
+          "category": "Find / Hand over",
+          "maps": [],
+          "raidClass": "NON_RAID",
+          "raidRequired": false
+        },
+        {
+          "text": "Hand over any Boss figurine",
+          "category": "Find / Hand over",
+          "maps": [],
+          "raidClass": "NON_RAID",
+          "raidRequired": false
+        },
+        {
+          "text": "Hand over any Trader figurine",
+          "category": "Find / Hand over",
+          "maps": [],
+          "raidClass": "NON_RAID",
+          "raidRequired": false
+        }
+      ],
+      "requirements": [],
+      "restrictions": [],
+      "fir": [],
+      "minLevel": 20,
+      "wikiLink": "https://escapefromtarkov.fandom.com/wiki/New_Beginning_(Prestige_1)",
+      "taskRequirements": [],
+      "raidRelevant": true,
+      "raidClass": "MAP_BOUND",
+      "mapBoundMaps": [
+        "The Lab"
+      ],
+      "hasAnyRaidObjectives": true,
+      "source": "json.tarkov.dev + Tarkov Wiki",
+      "wikiRevision": 371838
+    },
+    {
       "id": "6761f28a022f60bb320f3e95",
       "name": "New Beginning",
       "trader": "Ragman",
@@ -24304,6 +25482,83 @@
       "wikiRevision": 371838
     },
     {
+      "id": "6aad73e67a336545ed0657f3",
+      "name": "New Beginning",
+      "trader": "Ragman",
+      "maps": [
+        "The Lab"
+      ],
+      "type": "Kill / Survive / Find / Hand over",
+      "objectives": [
+        "Eliminate 50 Scavs",
+        "Survive and extract from The Lab",
+        "Hand over any PMC figurine",
+        "Hand over any Scav figurine",
+        "Hand over any Boss figurine",
+        "Hand over any Trader figurine"
+      ],
+      "objectiveDetails": [
+        {
+          "text": "Eliminate 50 Scavs",
+          "category": "Kill",
+          "maps": [],
+          "raidClass": "ANY_RAID",
+          "raidRequired": true
+        },
+        {
+          "text": "Survive and extract from The Lab",
+          "category": "Survive",
+          "maps": [
+            "The Lab"
+          ],
+          "raidClass": "MAP_BOUND",
+          "raidRequired": true
+        },
+        {
+          "text": "Hand over any PMC figurine",
+          "category": "Find / Hand over",
+          "maps": [],
+          "raidClass": "NON_RAID",
+          "raidRequired": false
+        },
+        {
+          "text": "Hand over any Scav figurine",
+          "category": "Find / Hand over",
+          "maps": [],
+          "raidClass": "NON_RAID",
+          "raidRequired": false
+        },
+        {
+          "text": "Hand over any Boss figurine",
+          "category": "Find / Hand over",
+          "maps": [],
+          "raidClass": "NON_RAID",
+          "raidRequired": false
+        },
+        {
+          "text": "Hand over any Trader figurine",
+          "category": "Find / Hand over",
+          "maps": [],
+          "raidClass": "NON_RAID",
+          "raidRequired": false
+        }
+      ],
+      "requirements": [],
+      "restrictions": [],
+      "fir": [],
+      "minLevel": 30,
+      "wikiLink": "https://escapefromtarkov.fandom.com/wiki/New_Beginning_(Prestige_1)",
+      "taskRequirements": [],
+      "raidRelevant": true,
+      "raidClass": "MAP_BOUND",
+      "mapBoundMaps": [
+        "The Lab"
+      ],
+      "hasAnyRaidObjectives": true,
+      "source": "json.tarkov.dev + Tarkov Wiki",
+      "wikiRevision": 371838
+    },
+    {
       "id": "6761ff17cdc36bd66102e9d0",
       "name": "New Beginning",
       "trader": "Ragman",
@@ -24378,7 +25633,7 @@
       ],
       "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 371839
+      "wikiRevision": 375489
     },
     {
       "id": "6848100b00afffa81f09e365",
@@ -27047,8 +28302,7 @@
         {
           "taskId": "597a0b2986f77426d66c0633",
           "statuses": [
-            "complete",
-            "active"
+            "complete"
           ]
         }
       ],
@@ -27383,7 +28637,7 @@
       "requirements": [],
       "restrictions": [],
       "fir": [],
-      "minLevel": 46,
+      "minLevel": 0,
       "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Consolation_Prize",
       "taskRequirements": [],
       "raidRelevant": true,
@@ -31049,10 +32303,8 @@
         {
           "text": "Survive and extract from the location",
           "category": "Survive",
-          "maps": [
-            "Shoreline"
-          ],
-          "raidClass": "MAP_BOUND",
+          "maps": [],
+          "raidClass": "ANY_RAID",
           "raidRequired": true
         }
       ],
@@ -31074,7 +32326,7 @@
       "mapBoundMaps": [
         "Shoreline"
       ],
-      "hasAnyRaidObjectives": false,
+      "hasAnyRaidObjectives": true,
       "source": "json.tarkov.dev + Tarkov Wiki",
       "wikiRevision": 371110
     },
@@ -31542,7 +32794,7 @@
       ],
       "hasAnyRaidObjectives": false,
       "source": "json.tarkov.dev + Tarkov Wiki",
-      "wikiRevision": 375440
+      "wikiRevision": 375596
     },
     {
       "id": "64f731ab83cfca080a361e42",

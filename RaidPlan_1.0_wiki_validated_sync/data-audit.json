@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2027-01-01T13:37:05.303Z",
+  "generatedAt": "2027-01-02T12:09:31.820Z",
   "summary": {
-    "tasks": 431,
+    "tasks": 448,
     "tasksWithCorrections": 0,
     "removedObjectives": 0,
-    "wordingMismatches": 139,
+    "wordingMismatches": 148,
     "wikiErrors": 0,
     "unparsedWikiPages": 0,
-    "excludedNonRaidTasks": 75,
-    "mapBoundTasks": 347,
-    "anyRaidTasks": 84,
+    "excludedNonRaidTasks": 79,
+    "mapBoundTasks": 363,
+    "anyRaidTasks": 85,
     "qaStatus": "pass",
-    "qaChecks": 3606,
+    "qaChecks": 3754,
     "qaCritical": 0,
     "qaWarnings": 0
   },
   "qa": {
     "status": "pass",
-    "checkCount": 3606,
+    "checkCount": 3754,
     "criticalCount": 0,
     "warningCount": 0,
     "issues": []
@@ -96,6 +96,21 @@
     {
       "id": "5ae3270f86f77445ba41d4dd",
       "name": "Gunsmith - AKM",
+      "trader": "Mechanic"
+    },
+    {
+      "id": "6a881bcf20dba6e9d70597a3",
+      "name": "To the Light - Bite the Dust",
+      "trader": "Peacekeeper"
+    },
+    {
+      "id": "6a8819620d25ca7b2908e14d",
+      "name": "To the Light - Dangerous Ambitions",
+      "trader": "Mechanic"
+    },
+    {
+      "id": "6a8852bc184783d23e047902",
+      "name": "To the Light - A Time to Gather Stones",
       "trader": "Mechanic"
     },
     {
@@ -397,6 +412,11 @@
       "id": "61e6e60c5ca3b3783662be27",
       "name": "Compensation for Damage - Wergild",
       "trader": "Fence"
+    },
+    {
+      "id": "6261483ac48e6c62a440fab7",
+      "name": "Make Amends - Software",
+      "trader": "Mechanic"
     }
   ],
   "corrections": [],
